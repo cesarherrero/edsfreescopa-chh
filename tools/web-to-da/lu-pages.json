@@ -1,0 +1,706 @@
+[
+ {
+  "path": "/lu/es/",
+  "url": "https://www.bankinter.lu/es/home",
+  "aliases": [
+   "/lu/es/home"
+  ],
+  "metadata": {
+   "title": "Productos y servicios de Banca Privada",
+   "description": "Te ofrecemos la mejor alternativa de productos y servicios de banca privada en una entidad con una elevada solvencia y con un alto estándar de calidad de servicio.",
+   "nav-title": "Ir a la home",
+   "robots": "index, follow",
+   "breadcrumbs": "false"
+  }
+ },
+ {
+  "path": "/lu/es/sobre-nosotros",
+  "url": "https://www.bankinter.lu/es/sobre-nosotros",
+  "aliases": [],
+  "metadata": {
+   "title": "Sobre nosotros",
+   "description": "Bankinter Luxembourg es una entidad bancaria 100% luxemburguesa, supervisada por el regulador local y miembro del Fondo de Garantía de Depósitos de Luxemburgo.",
+   "nav-order": "2",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/productos-servicios",
+  "url": "https://www.bankinter.lu/es/productos-servicios",
+  "aliases": [],
+  "metadata": {
+   "title": "Productos y servicios",
+   "description": "En Bankinter Luxembourg te ofrecemos una completa gama de productos y servicios de Banca Privada.",
+   "nav-order": "3",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/financiacion",
+  "url": "https://www.bankinter.lu/es/financiacion",
+  "aliases": [],
+  "metadata": {
+   "title": "Crédito Lombardo",
+   "description": "Una línea de crédito exclusiva y con unas condiciones económicas altamente competitivas.",
+   "nav-title": "Financiación",
+   "nav-order": "4",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/sicav",
+  "url": "https://www.bankinter.lu/es/sicav",
+  "aliases": [],
+  "metadata": {
+   "title": "Bankinter International Fund SICAV",
+   "description": "En Bankinter contamos con una SICAV propia en Luxemburgo: un vehículo UCITS armonizado con la legislación europea y supervisado por el regulador luxemburgués: CSSF.",
+   "nav-title": "SICAV",
+   "nav-order": "5",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/atencion-cliente",
+  "url": "https://www.bankinter.lu/es/atencion-cliente",
+  "aliases": [],
+  "metadata": {
+   "title": "Atención al cliente",
+   "description": "En Bankinter Luxembourg ponemos a tu disposición un teléfono y un email para que contactes con nosotros cuando lo desees.",
+   "nav-title": "Contacto",
+   "nav-order": "6",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/informacion-legal",
+  "url": "https://www.bankinter.lu/es/informacion-legal",
+  "aliases": [],
+  "metadata": {
+   "title": "Información Legal",
+   "description": "Consulta todo lo relacionado con la información legal de Bankinter Luxembourg.",
+   "nav-title": "Información legal",
+   "hide-in-nav": "true",
+   "nav-order": "7",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/informacion-legal/aviso-legal",
+  "url": "https://www.bankinter.lu/es/informacion-legal/aviso-legal",
+  "aliases": [],
+  "metadata": {
+   "title": "Aviso Legal",
+   "description": "Consulta nuestras condiciones legales.",
+   "nav-title": "Aviso legal",
+   "nav-order": "1",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/informacion-legal/condiciones-generales",
+  "url": "https://www.bankinter.lu/es/informacion-legal/condiciones-generales",
+  "aliases": [],
+  "metadata": {
+   "title": "Condiciones generales",
+   "description": "Consulta los términos y condiciones generales de Bankinter Luxembourg.",
+   "nav-order": "2",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/informacion-legal/politica-privacidad",
+  "url": "https://www.bankinter.lu/es/informacion-legal/politica-privacidad",
+  "aliases": [],
+  "metadata": {
+   "title": "Politica de privacidad",
+   "description": "Bankinter",
+   "nav-title": "Política de privacidad",
+   "nav-order": "3",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/informacion-legal/mifid",
+  "url": "https://www.bankinter.lu/es/informacion-legal/mifid",
+  "aliases": [],
+  "metadata": {
+   "title": "MIFID",
+   "description": "Bankinter Luxembourg y MiFID (Markets in Financial Instruments Directive).",
+   "nav-title": "MiFID",
+   "nav-order": "4",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/informacion-legal/prevencion-blanqueo",
+  "url": "https://www.bankinter.lu/es/informacion-legal/prevencion-blanqueo",
+  "aliases": [],
+  "metadata": {
+   "title": "Prevención de blanqueo de capitales",
+   "description": "Bankinter Luxembourg  y su papel de prevención del blanqueo de capitales y de la financiación del terrorismo.",
+   "nav-title": "Prevención de blanqueo",
+   "nav-order": "5",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/informacion-legal/directiva-servicios-pago",
+  "url": "https://www.bankinter.lu/es/informacion-legal/directiva-servicios-pago",
+  "aliases": [],
+  "metadata": {
+   "title": "Directiva Servicios de Pago",
+   "description": "En Bankinter Luxembourg reforzamos tu seguridad al operar con tus cuentas, hacer compras online o utilizar medios de pago electrónicos.",
+   "nav-title": "Directiva de Servicios de Pago",
+   "nav-order": "6",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/informacion-legal/sostenibilidad",
+  "url": "https://www.bankinter.lu/es/informacion-legal/sostenibilidad",
+  "aliases": [],
+  "metadata": {
+   "title": "Sostenibilidad",
+   "description": "Sostenibilidad",
+   "nav-order": "7",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/seguridad-privacidad",
+  "url": "https://www.bankinter.lu/es/seguridad-privacidad",
+  "aliases": [],
+  "metadata": {
+   "title": "Seguridad y privacidad",
+   "description": "Nuestros expertos en seguridad informática de Bankinter Luxembourg aclaran tus dudas sobre seguridad en internet y operativa bancaria.",
+   "hide-in-nav": "true",
+   "nav-order": "8",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/reclamaciones",
+  "url": "https://www.bankinter.lu/es/reclamaciones",
+  "aliases": [],
+  "metadata": {
+   "title": "Reclamaciones",
+   "description": "Bankinter Luxembourg pone a tu disposición el reglamento del servicio para la formulación de quejas y reclamaciones.",
+   "hide-in-nav": "true",
+   "nav-order": "9",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/accesibilidad",
+  "url": "https://www.bankinter.lu/es/accesibilidad",
+  "aliases": [],
+  "metadata": {
+   "title": "Declaración de accesibilidad",
+   "description": "Bankinter Luxembourg se compromete a hacer accesibles sus servicios de banca de consumo y comercio electrónico, de conformidad con la EAA.",
+   "nav-title": "Accesibilidad",
+   "hide-in-nav": "true",
+   "nav-order": "10",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/es/mapa-web",
+  "url": "https://www.bankinter.lu/es/mapa-web",
+  "aliases": [],
+  "metadata": {
+   "title": "Mapa web",
+   "description": "Encuentra todas las páginas de Bankinter Luxembourg.",
+   "hide-in-nav": "true",
+   "nav-order": "11",
+   "robots": "index, follow",
+   "breadcrumbs": "false"
+  }
+ },
+ {
+  "path": "/lu/pt/",
+  "url": "https://www.bankinter.lu/pt/home",
+  "aliases": [
+   "/lu/pt/home"
+  ],
+  "metadata": {
+   "title": "Produtos e serviços de Banca Privada",
+   "description": "Oferecemos-lhe a melhor alternativa de produtos e serviços de Banca Privada numa instituição com elevada solvência e um elevado padrão de qualidade de serviço.",
+   "robots": "index, follow",
+   "breadcrumbs": "false"
+  }
+ },
+ {
+  "path": "/lu/pt/sobre-nosotros",
+  "url": "https://www.bankinter.lu/pt/sobre-nos",
+  "aliases": [
+   "/lu/pt/sobre-nos"
+  ],
+  "metadata": {
+   "title": "Sobre nós",
+   "description": "O Bankinter Luxembourg é uma instituição bancária 100% luxemburguesa, supervisionada pelo regulador local e membro do Fonds de garantie des dépôts Luxembourg (FGDL).",
+   "nav-order": "2",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/productos-servicios",
+  "url": "https://www.bankinter.lu/pt/produtos-servicos",
+  "aliases": [
+   "/lu/pt/produtos-servicos"
+  ],
+  "metadata": {
+   "title": "Produtos e serviços",
+   "description": "No Bankinter Luxembourg oferecemos-lhe uma gama completa de produtos e serviços de Banca Privada.",
+   "nav-order": "3",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/financiacion",
+  "url": "https://www.bankinter.lu/pt/financiamento",
+  "aliases": [
+   "/lu/pt/financiamento"
+  ],
+  "metadata": {
+   "title": "Crédito Lombard",
+   "description": "Uma linha de crédito exclusiva e com condições económicas altamente competitivas.",
+   "nav-title": "Financiamento",
+   "nav-order": "4",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/sicav",
+  "url": "https://www.bankinter.lu/pt/sicav",
+  "aliases": [],
+  "metadata": {
+   "title": "Bankinter International Fund SICAV",
+   "description": "O Bankinter tem a sua própria SICAV no Luxemburgo: um veículo OICVM harmonizado com a legislação europeia e supervisionado pela entidade reguladora luxemburguesa: CSSF.",
+   "nav-title": "SICAV",
+   "nav-order": "5",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/atencion-cliente",
+  "url": "https://www.bankinter.lu/pt/atendimento-cliente",
+  "aliases": [
+   "/lu/pt/atendimento-cliente"
+  ],
+  "metadata": {
+   "title": "Atendimento ao cliente",
+   "description": "No Bankinter Luxembourg tem à disposição um número de telefone e um endereço de e-mail para que nos possa contactar sempre que desejar.",
+   "nav-order": "6",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/informacion-legal",
+  "url": "https://www.bankinter.lu/pt/informacao-legal",
+  "aliases": [
+   "/lu/pt/informacao-legal"
+  ],
+  "metadata": {
+   "title": "Informação legal",
+   "description": "Consulte toda a informação legal sobre o Bankinter Luxembourg.",
+   "hide-in-nav": "true",
+   "nav-order": "7",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/informacion-legal/aviso-legal",
+  "url": "https://www.bankinter.lu/pt/informacao-legal/aviso-legal",
+  "aliases": [
+   "/lu/pt/informacao-legal/aviso-legal"
+  ],
+  "metadata": {
+   "title": "Aviso legal",
+   "description": "Consulte as nossas condições legais.",
+   "nav-order": "1",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/informacion-legal/condiciones-generales",
+  "url": "https://www.bankinter.lu/pt/informacao-legal/condicoes-gerais",
+  "aliases": [
+   "/lu/pt/informacao-legal/condicoes-gerais"
+  ],
+  "metadata": {
+   "title": "Condições Gerais",
+   "description": "Consulte os termos e condições gerais do Bankinter Luxembourg.",
+   "nav-order": "2",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/informacion-legal/politica-privacidad",
+  "url": "https://www.bankinter.lu/pt/informacao-legal/politica-privacidade",
+  "aliases": [
+   "/lu/pt/informacao-legal/politica-privacidade"
+  ],
+  "metadata": {
+   "title": "Política de Privacidade",
+   "description": "Consulte todos os detalhes da política de privacidade do Bankinter Luxembourg.",
+   "nav-order": "3",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/informacion-legal/mifid",
+  "url": "https://www.bankinter.lu/pt/informacao-legal/mifid",
+  "aliases": [
+   "/lu/pt/informacao-legal/mifid"
+  ],
+  "metadata": {
+   "title": "MIFID",
+   "description": "Bankinter Luxembourg e MiFID (Markets in Financial Instruments Directive).",
+   "nav-order": "4",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/informacion-legal/prevencion-blanqueo",
+  "url": "https://www.bankinter.lu/pt/informacao-legal/prevencao-lavagem-dinheiro",
+  "aliases": [
+   "/lu/pt/informacao-legal/prevencao-lavagem-dinheiro"
+  ],
+  "metadata": {
+   "title": "Prevenção do Branqueamento de Capitais",
+   "description": "Bankinter Luxembourg e o seu papel na prevenção do branqueamento de capitais e do financiamento do terrorismo.",
+   "nav-title": "Prevenção do branqueamento",
+   "nav-order": "5",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/informacion-legal/directiva-servicios-pago",
+  "url": "https://www.bankinter.lu/pt/informacao-legal/diretiva-servicos-pagamento",
+  "aliases": [
+   "/lu/pt/informacao-legal/diretiva-servicos-pagamento"
+  ],
+  "metadata": {
+   "title": "Diretiva relativa aos serviços de pagamento",
+   "description": "No Bankinter Luxembourg reforçamos a sua segurança ao negociar com as suas contas, fazer compras online ou utilizar métodos de pagamento eletrónicos.",
+   "nav-title": "Diretiva de Serviços de Pagamento",
+   "nav-order": "6",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/informacion-legal/sostenibilidad",
+  "url": "https://www.bankinter.lu/pt/informacao-legal/sustentabilidade",
+  "aliases": [
+   "/lu/pt/informacao-legal/sustentabilidade"
+  ],
+  "metadata": {
+   "title": "Sustentabilidade",
+   "description": "Sustentabilidade",
+   "nav-order": "7",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/seguridad-privacidad",
+  "url": "https://www.bankinter.lu/pt/seguranca-privacidade",
+  "aliases": [
+   "/lu/pt/seguranca-privacidade"
+  ],
+  "metadata": {
+   "title": "Segurança e privacidade",
+   "description": "Os nossos peritos em segurança informática no Bankinter Luxembourg responderão às suas perguntas sobre segurança na Internet e operações bancárias.",
+   "hide-in-nav": "true",
+   "nav-order": "8",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/reclamaciones",
+  "url": "https://www.bankinter.lu/pt/reclamacoes",
+  "aliases": [
+   "/lu/pt/reclamacoes"
+  ],
+  "metadata": {
+   "title": "Reclamações",
+   "description": "O Bankinter Luxembourg coloca à sua disposição os regulamentos do serviço para a apresentação de queixas e reclamações.",
+   "hide-in-nav": "true",
+   "nav-order": "9",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/accesibilidad",
+  "url": "https://www.bankinter.lu/pt/acessibilidade",
+  "aliases": [
+   "/lu/pt/acessibilidade"
+  ],
+  "metadata": {
+   "title": "Declaração de acessibilidade",
+   "description": "O Bankinter Luxembourg compromete-se a tornar acessíveis os seus serviços de banca de retalho e comércio eletrónico, em conformidade com a EAA.",
+   "nav-title": "Acessibilidade",
+   "hide-in-nav": "true",
+   "nav-order": "10",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/pt/mapa-web",
+  "url": "https://www.bankinter.lu/pt/mapa-site",
+  "aliases": [
+   "/lu/pt/mapa-site"
+  ],
+  "metadata": {
+   "title": "Mapa Site",
+   "description": "Abaixo todas as páginas do Bankinter Luxembourg.",
+   "hide-in-nav": "true",
+   "nav-order": "11",
+   "robots": "index, follow",
+   "breadcrumbs": "false"
+  }
+ },
+ {
+  "path": "/lu/en/",
+  "url": "https://www.bankinter.lu/home",
+  "aliases": [
+   "/lu/en/home"
+  ],
+  "metadata": {
+   "title": "Private banking products and services",
+   "description": "We offer you the best private banking products and services at a bank with a high capital adequacy ratio and an excellent reputation for its service quality.",
+   "robots": "index, follow",
+   "breadcrumbs": "false"
+  }
+ },
+ {
+  "path": "/lu/en/sobre-nosotros",
+  "url": "https://www.bankinter.lu/about-us",
+  "aliases": [
+   "/lu/en/about-us"
+  ],
+  "metadata": {
+   "title": "About us",
+   "description": "Bankinter Luxembourg is a wholly Luxembourg bank, supervised by the local regulator and a member of the Luxembourg Deposit Guarantee Fund.",
+   "nav-order": "2",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/productos-servicios",
+  "url": "https://www.bankinter.lu/products-services",
+  "aliases": [
+   "/lu/en/products-services"
+  ],
+  "metadata": {
+   "title": "Products and services",
+   "description": "Bankinter Luxembourg offers a complete range of private banking products and services.",
+   "nav-order": "3",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/financiacion",
+  "url": "https://www.bankinter.lu/finance",
+  "aliases": [
+   "/lu/en/finance"
+  ],
+  "metadata": {
+   "title": "Lombard Credit",
+   "description": "An exclusive line of credit with extremely competitive economic conditions.",
+   "nav-title": "Finance",
+   "nav-order": "4",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/sicav",
+  "url": "https://www.bankinter.lu/sicav",
+  "aliases": [
+   "/lu/en/sicav"
+  ],
+  "metadata": {
+   "title": "Bankinter International Fund SICAV",
+   "description": "Bankinter has its own SICAV in Luxembourg: a UCITS vehicle that is fully compliant with European legislation and supervised by the Luxembourg regulator, CSSF.",
+   "nav-title": "SICAV",
+   "nav-order": "5",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/atencion-cliente",
+  "url": "https://www.bankinter.lu/customer-service",
+  "aliases": [
+   "/lu/en/customer-service"
+  ],
+  "metadata": {
+   "title": "Customer service",
+   "description": "At Bankinter Luxembourg we provide you with a phone number and email address so you can contact us whenever you want.",
+   "nav-order": "6",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/informacion-legal",
+  "url": "https://www.bankinter.lu/legal-information",
+  "aliases": [
+   "/lu/en/legal-information"
+  ],
+  "metadata": {
+   "title": "Legal Information",
+   "description": "Check all the legal information related to Bankinter Luxembourg.",
+   "nav-title": "Legal information",
+   "hide-in-nav": "true",
+   "nav-order": "7",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/informacion-legal/aviso-legal",
+  "url": "https://www.bankinter.lu/legal-information/legal-notice",
+  "aliases": [
+   "/lu/en/legal-information/legal-notice"
+  ],
+  "metadata": {
+   "title": "Legal notice",
+   "description": "Check our legal terms and conditions.",
+   "nav-order": "1",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/informacion-legal/condiciones-generales",
+  "url": "https://www.bankinter.lu/legal-information/general-terms-and-conditions",
+  "aliases": [
+   "/lu/en/legal-information/general-terms-and-conditions"
+  ],
+  "metadata": {
+   "title": "General terms and conditions",
+   "description": "Check the general terms and conditions of Bankinter Luxembourg.",
+   "nav-order": "2",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/informacion-legal/politica-privacidad",
+  "url": "https://www.bankinter.lu/legal-information/privacy-policy",
+  "aliases": [
+   "/lu/en/legal-information/privacy-policy"
+  ],
+  "metadata": {
+   "title": "Privacy policy",
+   "description": "Check the Bankinter Luxembourg privacy policy.",
+   "nav-order": "3",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/informacion-legal/mifid",
+  "url": "https://www.bankinter.lu/legal-information/mifid",
+  "aliases": [
+   "/lu/en/legal-information/mifid"
+  ],
+  "metadata": {
+   "title": "MIFID",
+   "description": "Bankinter Luxembourg and MiFID (Markets in Financial Instruments Directive).",
+   "nav-order": "4",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/informacion-legal/prevencion-blanqueo",
+  "url": "https://www.bankinter.lu/legal-information/anti-money-laundering",
+  "aliases": [
+   "/lu/en/legal-information/anti-money-laundering"
+  ],
+  "metadata": {
+   "title": "Anti-money laundering",
+   "description": "Bankinter Luxembourg and its role in preventing money laundering and terrorist financing.",
+   "nav-order": "5",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/informacion-legal/directiva-servicios-pago",
+  "url": "https://www.bankinter.lu/legal-information/payment-services-directive",
+  "aliases": [
+   "/lu/en/legal-information/payment-services-directive"
+  ],
+  "metadata": {
+   "title": "Payment Services Directive",
+   "description": "At Bankinter Luxembourg we strengthen your security when you do your everyday banking, shop online and use electronic payment methods.",
+   "nav-order": "6",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/informacion-legal/sostenibilidad",
+  "url": "https://www.bankinter.lu/legal-information/sustainability",
+  "aliases": [
+   "/lu/en/legal-information/sustainability"
+  ],
+  "metadata": {
+   "title": "Sustainability",
+   "description": "Sustainability",
+   "nav-order": "7",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/seguridad-privacidad",
+  "url": "https://www.bankinter.lu/security-privacy",
+  "aliases": [
+   "/lu/en/security-privacy"
+  ],
+  "metadata": {
+   "title": "Security and privacy",
+   "description": "Bankinter Luxembourg’s IT security experts will be happy to answer any questions about internet banking and security.",
+   "hide-in-nav": "true",
+   "nav-order": "8",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/reclamaciones",
+  "url": "https://www.bankinter.lu/complaints",
+  "aliases": [
+   "/lu/en/complaints"
+  ],
+  "metadata": {
+   "title": "Complaints",
+   "description": "Check the Bankinter Luxembourg regulation on how to file claims and complaints.",
+   "hide-in-nav": "true",
+   "nav-order": "9",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/accesibilidad",
+  "url": "https://www.bankinter.lu/accessibility",
+  "aliases": [
+   "/lu/en/accessibility"
+  ],
+  "metadata": {
+   "title": "Accessibility Statement",
+   "description": "Bankinter Luxembourg is committed to making its consumer banking and e-commerce services accessible, in accordance with the EAA.",
+   "nav-title": "Accessibility",
+   "hide-in-nav": "true",
+   "nav-order": "10",
+   "robots": "index, follow"
+  }
+ },
+ {
+  "path": "/lu/en/mapa-web",
+  "url": "https://www.bankinter.lu/site-map",
+  "aliases": [
+   "/lu/en/site-map"
+  ],
+  "metadata": {
+   "title": "Site map",
+   "description": "Find all the Bankinter Luxembourg web pages.",
+   "hide-in-nav": "true",
+   "nav-order": "11",
+   "robots": "index, follow",
+   "breadcrumbs": "false"
+  }
+ }
+]

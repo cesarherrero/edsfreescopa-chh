@@ -6,6 +6,7 @@
  */
 import { toClassName } from '../../scripts/aem.js';
 import { isSameOriginImage, moveInstrumentation } from '../../scripts/scripts.js';
+import { legacyRichText } from '../../scripts/cti-atoms.js';
 
 const TYPES = ['image', 'centered', 'video', 'video-dist', 'form'];
 const LEVELS = ['1', '2', '3', '4', '5', '6'];
@@ -169,7 +170,7 @@ function createFields(cells) {
       && [...cell.childNodes].every((n) => n === only || !n.textContent.trim());
     const fragment = document.createDocumentFragment();
     fragment.append(...(inline && single ? only.childNodes : cell.childNodes));
-    return fragment;
+    return legacyRichText(fragment);
   };
 
   const imageSource = () => {

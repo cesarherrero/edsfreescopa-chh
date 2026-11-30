@@ -163,7 +163,7 @@
         {
           "component": "select",
           "name": "columns",
-          "label": "Row of maps",
+          "label": "Columns",
           "valueType": "string",
           "options": [
             {
@@ -184,7 +184,7 @@
             }
           ],
           "value": "",
-          "description": "Consecutive Mapa Web blocks with the same value share a row."
+          "description": "Splits the sections of the block in columns. Consecutive one-column Mapa Web blocks share a row."
         },
         {
           "component": "text",

@@ -27,6 +27,20 @@ export const ATOM_FIELDS = {
   link: (p) => [p, `${p}Text`, `${p}NewTab`, `${p}Icon`, `${p}AccessibilityLabel`],
 };
 
+/** Rich text as AEM renders it: plain links (decorateButtons makes buttons of lone links). */
+export function legacyRichText(content) {
+  content?.querySelectorAll?.('a.button, .button-container').forEach((node) => {
+    node.classList.remove('button', 'primary', 'secondary', 'button-container');
+    if (!node.classList.length) node.removeAttribute('class');
+  });
+  // DA lists carry no class: numbered lists get the legacy .list--ordered
+  content?.querySelectorAll?.('ol:not([class])').forEach((ol) => {
+    ol.className = 'list list--ordered';
+    [...ol.children].forEach((li) => li.classList.add('list__item'));
+  });
+  return content;
+}
+
 /** Rich content of a cell; inline unwraps a single paragraph or heading (titles). */
 export function richContent(cell, inline) {
   if (!cell || (!cellText(cell) && !cell.querySelector('img'))) return null;
@@ -36,7 +50,7 @@ export function richContent(cell, inline) {
   const fragment = document.createDocumentFragment();
   fragment.append(...[...(inline && single ? only.childNodes : cell.childNodes)]
     .map((n) => n.cloneNode(true)));
-  return fragment;
+  return legacyRichText(fragment);
 }
 
 /** Same-origin images get the EDS optimised renditions; others keep their URL. */

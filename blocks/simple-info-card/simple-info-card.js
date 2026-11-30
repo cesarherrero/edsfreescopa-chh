@@ -7,7 +7,7 @@
 import {
   cellImage, el, groupConfig, readBlock, resolveLink,
 } from '../../scripts/cti-commons.js';
-import { richContent } from '../../scripts/cti-atoms.js';
+import { bullets, richContent } from '../../scripts/cti-atoms.js';
 
 export const FIELDS = ['title', 'text', 'image', 'alt', 'view', 'itemIcon', 'color', 'linkText', 'link',
   'linkTarget', 'icon'];
@@ -28,7 +28,8 @@ export function cardModel(block) {
   const m = {
     cells,
     title: value('title') || null,
-    text: richContent(cells.text),
+    // DA lists carry no class: the legacy Simple Info lists are .list_bullets
+    text: bullets(richContent(cells.text)),
     linkText: value('linkText') || null,
     icon: value('icon') || null,
     color: COLORS.includes(value('color')) ? value('color') : null,

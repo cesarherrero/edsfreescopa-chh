@@ -16,7 +16,9 @@
  *   conservando el resto de hojas que ya existan.
  *
  * Uso:  DA_TOKEN=... ORG=<org> SITE=<site> node tools/seed-content/seed.mjs
- *         [--dry-run] [--force] [--no-preview]
+ *         [--dry-run] [--force] [--no-preview] [--only=/lu,/metadata.json,/redirects.json]
+ * --only sube solo las rutas que empiezan por esos prefijos (p. ej. el portal de Luxemburgo) y no
+ * exige que el sitio esté vacío: sobrescribe únicamente esas rutas.
  * Si no hay DA_TOKEN se usa ~/.aem/da-token.json (npx -y github:adobe-rnd/da-auth-helper token).
  * Node 18+ (fetch nativo), sin dependencias.
  */
@@ -43,13 +45,14 @@ const HLX_ADMIN = 'https://admin.hlx.page';
 const DRY_RUN = process.argv.includes('--dry-run');
 const FORCE = process.argv.includes('--force');
 const NO_PREVIEW = process.argv.includes('--no-preview');
+const ONLY = process.argv.find((a) => a.startsWith('--only='))?.split('=')[1].split(',').filter(Boolean);
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../demo-content');
 const TEXT_TYPES = { html: 'text/html', json: 'application/json', svg: 'image/svg+xml' };
 const MEDIA_TYPES = {
   png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', gif: 'image/gif', webp: 'image/webp', avif: 'image/avif', mp4: 'video/mp4', pdf: 'application/pdf',
 };
-const PREVIEW_EXT = ['html', 'json'];
+const PREVIEW_EXT = ['html', 'json', 'pdf'];
 
 const fail = (msg) => { console.error(`✖ ${msg}`); process.exit(1); };
 if (!ORG || !SITE) fail('Indica el sitio destino: ORG=<org> SITE=<site> (en minúsculas, como en da.live).');
@@ -123,7 +126,8 @@ async function pool(items, fn) {
   return errors;
 }
 
-const files = walk(ROOT).sort();
+const inScope = (f) => !ONLY || ONLY.some((p) => f === p || f.startsWith(p.endsWith('/') ? p : `${p}/`));
+const files = walk(ROOT).filter(inScope).sort();
 const toPreview = files
   .filter((f) => PREVIEW_EXT.includes(f.split('.').pop()) && !f.startsWith('/drafts/') && f !== '/redirects.json')
   .map((f) => f.replace(/\.html$/, ''));
@@ -139,7 +143,7 @@ if (DRY_RUN) {
 const list = await request(`${DA_ADMIN}/list/${ORG}/${SITE}/`, { headers: auth });
 if (list.status === 401 || list.status === 403) fail(`Sin permisos en ${ORG}/${SITE} (${list.status}). Renueva el token o revisa los permisos del sitio.`);
 const existing = list.ok ? await list.json() : [];
-if (existing.length && !FORCE) fail(`El sitio ${ORG}/${SITE} no está vacío. Usa --force para sobrescribir las rutas coincidentes.`);
+if (existing.length && !FORCE && !ONLY) fail(`El sitio ${ORG}/${SITE} no está vacío. Usa --force para sobrescribir las rutas coincidentes.`);
 
 console.log('Subiendo a da.live…');
 const errors = await pool(files, upload);
