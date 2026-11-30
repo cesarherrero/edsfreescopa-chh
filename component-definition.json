@@ -63,14 +63,13 @@
           "title": "Accordion",
           "id": "accordion",
           "model": "accordion",
-          "filter": "accordion",
           "plugins": {
             "da": {
               "name": "accordion",
-              "rows": 1,
-              "columns": 2
+              "type": "key-value-block"
             }
-          }
+          },
+          "filter": "accordion"
         },
         {
           "title": "Accordion Item",
@@ -78,9 +77,7 @@
           "model": "accordion-item",
           "plugins": {
             "da": {
-              "name": "accordion-item",
-              "rows": 2,
-              "columns": 0,
+              "unsafeHTML": "<div><div></div><div></div></div>",
               "fields": [
                 {
                   "name": "summary",
@@ -91,6 +88,115 @@
                   "selector": "div:nth-child(2)"
                 }
               ]
+            }
+          }
+        },
+        {
+          "title": "Agrupacion de Enlaces",
+          "id": "agrupacion-de-enlaces",
+          "model": "agrupacion-de-enlaces",
+          "plugins": {
+            "da": {
+              "name": "agrupacion-de-enlaces",
+              "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Enlace Card",
+          "id": "enlace-card",
+          "model": "enlace-card",
+          "plugins": {
+            "da": {
+              "name": "enlace-card",
+              "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Agrupacion Destacados Imagen Animada",
+          "id": "agrupacion-destacados-imagen-animada",
+          "model": "agrupacion-destacados-imagen-animada",
+          "plugins": {
+            "da": {
+              "name": "agrupacion-destacados-imagen-animada",
+              "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Destacados Imagen Animada Card",
+          "id": "destacados-imagen-animada-card",
+          "model": "destacados-imagen-animada-card",
+          "plugins": {
+            "da": {
+              "name": "destacados-imagen-animada-card",
+              "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Agrupacion Destacados",
+          "id": "agrupacion-destacados",
+          "model": "agrupacion-destacados",
+          "plugins": {
+            "da": {
+              "name": "agrupacion-destacados",
+              "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Destacados Card",
+          "id": "destacados-card",
+          "model": "destacados-card",
+          "plugins": {
+            "da": {
+              "name": "destacados-card",
+              "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Banner Carousel Corporatif",
+          "id": "banner-carousel-corporatif",
+          "model": "banner-carousel-corporatif",
+          "plugins": {
+            "da": {
+              "name": "banner-carousel-corporatif",
+              "type": "key-value-block"
+            }
+          },
+          "filter": "banner-carousel-corporatif"
+        },
+        {
+          "title": "Slide",
+          "id": "banner-carousel-corporatif-slide",
+          "model": "banner-carousel-corporatif-slide",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div><div>slide</div><div></div><div></div></div>",
+              "fields": [
+                {
+                  "name": "image",
+                  "selector": "div:nth-child(2)"
+                },
+                {
+                  "name": "alt",
+                  "selector": "div:nth-child(3)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "Banner Imagen de Fondo",
+          "id": "banner-imagen-de-fondo",
+          "model": "banner-imagen-de-fondo",
+          "plugins": {
+            "da": {
+              "name": "banner-imagen-de-fondo",
+              "type": "key-value-block"
             }
           }
         },
@@ -241,6 +347,124 @@
           }
         },
         {
+          "title": "Destacado Principal",
+          "id": "destacado-principal",
+          "model": "destacado-principal",
+          "plugins": {
+            "da": {
+              "name": "destacado-principal",
+              "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Destacado Simple",
+          "id": "destacado-simple",
+          "model": "destacado-simple",
+          "plugins": {
+            "da": {
+              "name": "destacado-simple",
+              "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Footer Footer",
+          "id": "footer-footer",
+          "model": "footer-footer",
+          "filter": "footer-footer",
+          "plugins": {
+            "da": {
+              "name": "footer-footer",
+              "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Footer Footer Social Network",
+          "id": "footer-footer-social",
+          "model": "footer-footer-social",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div><div>social</div><div></div><div></div><div></div><div></div></div>",
+              "fields": [
+                {
+                  "name": "network",
+                  "selector": "div:nth-child(2)"
+                },
+                {
+                  "name": "link",
+                  "selector": "div:nth-child(3)"
+                },
+                {
+                  "name": "text",
+                  "selector": "div:nth-child(4)"
+                },
+                {
+                  "name": "target",
+                  "selector": "div:nth-child(5)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "Footer Simple",
+          "id": "footer-simple",
+          "model": "footer-simple",
+          "filter": "footer-simple",
+          "plugins": {
+            "da": {
+              "name": "footer-simple",
+              "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Footer Simple Legal Link",
+          "id": "footer-simple-legal",
+          "model": "footer-simple-legal",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div><div>legal</div><div>link</div><div></div><div></div></div>",
+              "fields": [
+                {
+                  "name": "type",
+                  "selector": "div:nth-child(2)"
+                },
+                {
+                  "name": "link",
+                  "selector": "div:nth-child(3)"
+                },
+                {
+                  "name": "text",
+                  "selector": "div:nth-child(4)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "Footer Simple Column",
+          "id": "footer-simple-column",
+          "model": "footer-simple-column",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div><div>column</div><div></div><div></div></div>",
+              "fields": [
+                {
+                  "name": "title",
+                  "selector": "div:nth-child(2)"
+                },
+                {
+                  "name": "links",
+                  "selector": "div:nth-child(3)"
+                }
+              ]
+            }
+          }
+        },
+        {
           "title": "Fragment",
           "id": "fragment",
           "model": "fragment",
@@ -255,6 +479,110 @@
                 {
                   "name": "urlText",
                   "selector": "div>div>p>a"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "Header Navigation",
+          "id": "header-navigation",
+          "model": "header-navigation",
+          "filter": "header-navigation",
+          "plugins": {
+            "da": {
+              "name": "header-navigation",
+              "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Header Navigation Item",
+          "id": "header-navigation-item",
+          "model": "header-navigation-item",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div><div>item</div><div></div><div>link</div><div></div><div></div><div></div><div></div></div>",
+              "fields": [
+                {
+                  "name": "title",
+                  "selector": "div:nth-child(2)"
+                },
+                {
+                  "name": "type",
+                  "selector": "div:nth-child(3)"
+                },
+                {
+                  "name": "link",
+                  "selector": "div:nth-child(4)"
+                },
+                {
+                  "name": "column1",
+                  "selector": "div:nth-child(5)"
+                },
+                {
+                  "name": "column2",
+                  "selector": "div:nth-child(6)"
+                },
+                {
+                  "name": "column3",
+                  "selector": "div:nth-child(7)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "Header Tools",
+          "id": "header-tools",
+          "model": "header-tools",
+          "filter": "header-tools",
+          "plugins": {
+            "da": {
+              "name": "header-tools",
+              "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Header Tools Site",
+          "id": "header-tools-site",
+          "model": "header-tools-site",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div><div>site</div><div></div><div></div><div></div></div>",
+              "fields": [
+                {
+                  "name": "link",
+                  "selector": "div:nth-child(2)"
+                },
+                {
+                  "name": "text",
+                  "selector": "div:nth-child(3)"
+                },
+                {
+                  "name": "current",
+                  "selector": "div:nth-child(4)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "Header Tools Section",
+          "id": "header-tools-section",
+          "model": "header-tools-section",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div><div>section</div><div></div><div></div><div></div></div>",
+              "fields": [
+                {
+                  "name": "link",
+                  "selector": "div:nth-child(2)"
+                },
+                {
+                  "name": "text",
+                  "selector": "div:nth-child(3)"
                 }
               ]
             }
@@ -279,6 +607,126 @@
                 {
                   "name": "text",
                   "selector": "div>div>h1"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "Lista Colores Numerada",
+          "id": "lista-colores-numerada",
+          "model": "lista-colores-numerada",
+          "plugins": {
+            "da": {
+              "name": "lista-colores-numerada",
+              "type": "key-value-block"
+            }
+          },
+          "filter": "lista-colores-numerada"
+        },
+        {
+          "title": "Numbered Item (first list)",
+          "id": "lista-colores-numerada-item",
+          "model": "lista-colores-numerada-item",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div><div>list1</div><div></div><div></div></div>",
+              "fields": [
+                {
+                  "name": "title",
+                  "selector": "div:nth-child(2)"
+                },
+                {
+                  "name": "text",
+                  "selector": "div:nth-child(3)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "Numbered Item (second list)",
+          "id": "lista-colores-numerada-item-2",
+          "model": "lista-colores-numerada-item-2",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div><div>list2</div><div></div><div></div></div>",
+              "fields": [
+                {
+                  "name": "title",
+                  "selector": "div:nth-child(2)"
+                },
+                {
+                  "name": "text",
+                  "selector": "div:nth-child(3)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "Mapa Web",
+          "id": "mapa-web",
+          "model": "mapa-web",
+          "plugins": {
+            "da": {
+              "name": "mapa-web",
+              "type": "key-value-block"
+            }
+          },
+          "filter": "mapa-web"
+        },
+        {
+          "title": "Section (manual)",
+          "id": "mapa-web-section",
+          "model": "mapa-web-section",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div><div>section</div><div></div><div></div><div></div></div>",
+              "fields": [
+                {
+                  "name": "title",
+                  "selector": "div:nth-child(2)"
+                },
+                {
+                  "name": "lineColor",
+                  "selector": "div:nth-child(3)"
+                },
+                {
+                  "name": "groups",
+                  "selector": "div:nth-child(4)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "title": "Section (dynamic)",
+          "id": "mapa-web-pages",
+          "model": "mapa-web-pages",
+          "plugins": {
+            "da": {
+              "unsafeHTML": "<div><div>pages</div><div></div><div></div><div></div><div></div><div></div></div>",
+              "fields": [
+                {
+                  "name": "title",
+                  "selector": "div:nth-child(2)"
+                },
+                {
+                  "name": "lineColor",
+                  "selector": "div:nth-child(3)"
+                },
+                {
+                  "name": "parent",
+                  "selector": "div:nth-child(4)"
+                },
+                {
+                  "name": "levels",
+                  "selector": "div:nth-child(5)"
+                },
+                {
+                  "name": "extras",
+                  "selector": "div:nth-child(6)"
                 }
               ]
             }
@@ -325,6 +773,28 @@
                   "selector": "div>div>p>a"
                 }
               ]
+            }
+          }
+        },
+        {
+          "title": "Simple Info",
+          "id": "simple-info",
+          "model": "simple-info",
+          "plugins": {
+            "da": {
+              "name": "simple-info",
+              "type": "key-value-block"
+            }
+          }
+        },
+        {
+          "title": "Simple Info Card",
+          "id": "simple-info-card",
+          "model": "simple-info-card",
+          "plugins": {
+            "da": {
+              "name": "simple-info-card",
+              "type": "key-value-block"
             }
           }
         },
@@ -377,6 +847,17 @@
                   "selector": "div:nth-child(2)"
                 }
               ]
+            }
+          }
+        },
+        {
+          "title": "Title",
+          "id": "title",
+          "model": "title",
+          "plugins": {
+            "da": {
+              "name": "title",
+              "type": "key-value-block"
             }
           }
         },

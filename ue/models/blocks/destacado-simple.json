@@ -1,0 +1,213 @@
+{
+  "definitions": [
+    {
+      "title": "Destacado Simple",
+      "id": "destacado-simple",
+      "model": "destacado-simple",
+      "plugins": {
+        "da": {
+          "name": "destacado-simple",
+          "type": "key-value-block"
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "destacado-simple",
+      "fields": [
+        {
+          "component": "select",
+          "name": "type",
+          "label": "Type",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Box",
+              "value": "box"
+            },
+            {
+              "name": "Quote",
+              "value": "quote"
+            }
+          ],
+          "value": "box"
+        },
+        {
+          "component": "text",
+          "name": "descriptor",
+          "label": "Title descriptor",
+          "valueType": "string",
+          "description": "Short text above the title, in uppercase."
+        },
+        {
+          "component": "richtext",
+          "name": "title",
+          "label": "Title",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "titleLevel",
+          "label": "Title level",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "H1",
+              "value": "1"
+            },
+            {
+              "name": "H2",
+              "value": "2"
+            },
+            {
+              "name": "H3",
+              "value": "3"
+            },
+            {
+              "name": "H4",
+              "value": "4"
+            },
+            {
+              "name": "H5",
+              "value": "5"
+            },
+            {
+              "name": "H6",
+              "value": "6"
+            }
+          ]
+        },
+        {
+          "component": "select",
+          "name": "titleSize",
+          "label": "Title size",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ]
+        },
+        {
+          "component": "richtext",
+          "name": "standfirst",
+          "label": "Text",
+          "valueType": "string",
+          "description": "Box: text next to the title. Quote: the quote."
+        },
+        {
+          "component": "richtext",
+          "name": "description",
+          "label": "Author",
+          "valueType": "string",
+          "description": "Who says the quote, shown under a line.",
+          "condition": {
+            "===": [
+              {
+                "var": "type"
+              },
+              "quote"
+            ]
+          }
+        },
+        {
+          "component": "text",
+          "name": "icon",
+          "label": "Icon",
+          "valueType": "string",
+          "description": "Optional. With an icon the box is white and the colour goes to the icon circle."
+        },
+        {
+          "component": "aem-content",
+          "name": "link",
+          "label": "Link",
+          "valueType": "string",
+          "description": "Optional. The whole box navigates to this page on click."
+        },
+        {
+          "component": "select",
+          "name": "color",
+          "label": "Color",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "None",
+              "value": ""
+            },
+            {
+              "name": "yellow",
+              "value": "yellow"
+            },
+            {
+              "name": "cyan",
+              "value": "cyan"
+            },
+            {
+              "name": "orange",
+              "value": "orange"
+            },
+            {
+              "name": "light-grey",
+              "value": "light-grey"
+            },
+            {
+              "name": "bkj-yellow",
+              "value": "bkj-yellow"
+            },
+            {
+              "name": "bkj-turquoise",
+              "value": "bkj-turquoise"
+            },
+            {
+              "name": "bkj-blue",
+              "value": "bkj-blue"
+            },
+            {
+              "name": "bkj-red",
+              "value": "bkj-red"
+            }
+          ],
+          "value": ""
+        },
+        {
+          "component": "text",
+          "name": "id",
+          "label": "ID",
+          "valueType": "string",
+          "description": "Optional. Anchor id of the block."
+        }
+      ]
+    }
+  ],
+  "filters": []
+}

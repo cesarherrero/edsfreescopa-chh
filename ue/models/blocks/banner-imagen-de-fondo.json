@@ -1,0 +1,495 @@
+{
+  "definitions": [
+    {
+      "title": "Banner Imagen de Fondo",
+      "id": "banner-imagen-de-fondo",
+      "model": "banner-imagen-de-fondo",
+      "plugins": {
+        "da": {
+          "name": "banner-imagen-de-fondo",
+          "type": "key-value-block"
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "banner-imagen-de-fondo",
+      "fields": [
+        {
+          "component": "select",
+          "name": "appearance",
+          "label": "Appearance",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (white box on the image)",
+              "value": ""
+            },
+            {
+              "name": "Full image",
+              "value": "full-img"
+            }
+          ],
+          "value": ""
+        },
+        {
+          "component": "select",
+          "name": "boxPosition",
+          "label": "Box position",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Right",
+              "value": "right"
+            },
+            {
+              "name": "Left",
+              "value": "left"
+            }
+          ],
+          "value": "right"
+        },
+        {
+          "component": "select",
+          "name": "boxWidth",
+          "label": "Box width",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Normal",
+              "value": "normal"
+            },
+            {
+              "name": "Wide",
+              "value": "wide"
+            }
+          ],
+          "value": "normal"
+        },
+        {
+          "component": "boolean",
+          "name": "noContainer",
+          "label": "Without container",
+          "valueType": "boolean",
+          "description": "The banner takes the whole width of the page."
+        },
+        {
+          "component": "select",
+          "name": "spacing",
+          "label": "Spacing",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (mb-24 mb-sm-40)",
+              "value": "default"
+            },
+            {
+              "name": "Large (mb-24 mb-sm-64)",
+              "value": "large"
+            },
+            {
+              "name": "None (mb-0)",
+              "value": "none"
+            }
+          ],
+          "value": "default"
+        },
+        {
+          "component": "select",
+          "name": "linkStyle",
+          "label": "Primary link style",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Button",
+              "value": "button"
+            },
+            {
+              "name": "Text link",
+              "value": "text-link"
+            }
+          ],
+          "value": "button"
+        },
+        {
+          "component": "select",
+          "name": "secondaryLinkStyle",
+          "label": "Secondary link style",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Button",
+              "value": "button"
+            },
+            {
+              "name": "Text link",
+              "value": "text-link"
+            }
+          ],
+          "value": "button"
+        },
+        {
+          "component": "text",
+          "name": "id",
+          "label": "ID",
+          "valueType": "string",
+          "description": "Optional. Anchor id of the block."
+        },
+        {
+          "component": "richtext",
+          "name": "standfirst",
+          "label": "Standfirst",
+          "valueType": "string"
+        },
+        {
+          "component": "richtext",
+          "name": "title",
+          "label": "Title",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "titleType",
+          "label": "Title type / size",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ]
+        },
+        {
+          "component": "select",
+          "name": "titleLevel",
+          "label": "Title level",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (H2)",
+              "value": ""
+            },
+            {
+              "name": "H1",
+              "value": "1"
+            },
+            {
+              "name": "H2",
+              "value": "2"
+            },
+            {
+              "name": "H3",
+              "value": "3"
+            },
+            {
+              "name": "H4",
+              "value": "4"
+            },
+            {
+              "name": "H5",
+              "value": "5"
+            },
+            {
+              "name": "H6",
+              "value": "6"
+            }
+          ]
+        },
+        {
+          "component": "text",
+          "name": "titleDescriptor",
+          "label": "Title descriptor",
+          "valueType": "string",
+          "description": "Short text above the title, in uppercase."
+        },
+        {
+          "component": "select",
+          "name": "titleDescriptorLevel",
+          "label": "Title descriptor level",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "1"
+            },
+            {
+              "name": "H2",
+              "value": "2"
+            },
+            {
+              "name": "H3",
+              "value": "3"
+            },
+            {
+              "name": "H4",
+              "value": "4"
+            },
+            {
+              "name": "H5",
+              "value": "5"
+            },
+            {
+              "name": "H6",
+              "value": "6"
+            },
+            {
+              "name": "Paragraph",
+              "value": "p"
+            }
+          ],
+          "value": "1"
+        },
+        {
+          "component": "select",
+          "name": "titleDescriptorSize",
+          "label": "Title descriptor size",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ],
+          "value": "h6"
+        },
+        {
+          "component": "richtext",
+          "name": "titleSubtitle",
+          "label": "Title subtitle",
+          "valueType": "string"
+        },
+        {
+          "component": "richtext",
+          "name": "titleStandfirst",
+          "label": "Title standfirst",
+          "valueType": "string"
+        },
+        {
+          "component": "boolean",
+          "name": "titleShowLine",
+          "label": "Show accent line",
+          "valueType": "boolean"
+        },
+        {
+          "component": "text",
+          "name": "titleId",
+          "label": "Title ID",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "titleVariant",
+          "label": "Title style: variant",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "Secondary",
+              "value": "title--secondary"
+            }
+          ]
+        },
+        {
+          "component": "select",
+          "name": "titleLineColor",
+          "label": "Title style: line color",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (orange)",
+              "value": ""
+            },
+            {
+              "name": "cyan",
+              "value": "title--cyan"
+            },
+            {
+              "name": "yellow",
+              "value": "title--yellow"
+            },
+            {
+              "name": "gray-business",
+              "value": "title--gray-business"
+            },
+            {
+              "name": "gray-dark",
+              "value": "title--gray-dark"
+            },
+            {
+              "name": "bkj-yellow",
+              "value": "title--bkj-yellow"
+            },
+            {
+              "name": "bkj-turquoise",
+              "value": "title--bkj-turquoise"
+            },
+            {
+              "name": "bkj-blue",
+              "value": "title--bkj-blue"
+            },
+            {
+              "name": "ca-grey-input",
+              "value": "title--ca-grey-input"
+            },
+            {
+              "name": "bki-green",
+              "value": "title--bki-green"
+            },
+            {
+              "name": "bki-orange",
+              "value": "title--bki-orange"
+            }
+          ]
+        },
+        {
+          "component": "reference",
+          "name": "image",
+          "label": "Image",
+          "valueType": "string"
+        },
+        {
+          "component": "text",
+          "name": "imageAlt",
+          "label": "Image alternative text",
+          "valueType": "string",
+          "description": "Leave empty if the image is decorative."
+        },
+        {
+          "component": "text",
+          "name": "imageTitle",
+          "label": "Image caption",
+          "valueType": "string"
+        },
+        {
+          "component": "boolean",
+          "name": "imageDisplayPopupTitle",
+          "label": "Display caption as pop-up",
+          "valueType": "boolean"
+        },
+        {
+          "component": "aem-content",
+          "name": "imageLink",
+          "label": "Image link",
+          "valueType": "string"
+        },
+        {
+          "component": "boolean",
+          "name": "imageLinkNewTab",
+          "label": "Open image link in new tab",
+          "valueType": "boolean"
+        },
+        {
+          "component": "aem-content",
+          "name": "primaryLink",
+          "label": "Primary link",
+          "valueType": "string"
+        },
+        {
+          "component": "text",
+          "name": "primaryLinkText",
+          "label": "Primary link text",
+          "valueType": "string"
+        },
+        {
+          "component": "boolean",
+          "name": "primaryLinkNewTab",
+          "label": "Open primary link in new tab",
+          "valueType": "boolean"
+        },
+        {
+          "component": "text",
+          "name": "primaryLinkIcon",
+          "label": "Primary link icon",
+          "valueType": "string",
+          "description": "Optional. Icon name of the design system, e.g. arrow-right-16."
+        },
+        {
+          "component": "text",
+          "name": "primaryLinkAccessibilityLabel",
+          "label": "Primary link accessibility label",
+          "valueType": "string"
+        },
+        {
+          "component": "aem-content",
+          "name": "secondaryLink",
+          "label": "Secondary link",
+          "valueType": "string"
+        },
+        {
+          "component": "text",
+          "name": "secondaryLinkText",
+          "label": "Secondary link text",
+          "valueType": "string"
+        },
+        {
+          "component": "boolean",
+          "name": "secondaryLinkNewTab",
+          "label": "Open secondary link in new tab",
+          "valueType": "boolean"
+        },
+        {
+          "component": "text",
+          "name": "secondaryLinkIcon",
+          "label": "Secondary link icon",
+          "valueType": "string",
+          "description": "Optional. Icon name of the design system, e.g. arrow-right-16."
+        },
+        {
+          "component": "text",
+          "name": "secondaryLinkAccessibilityLabel",
+          "label": "Secondary link accessibility label",
+          "valueType": "string"
+        }
+      ]
+    }
+  ],
+  "filters": []
+}

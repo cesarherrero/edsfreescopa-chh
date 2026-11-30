@@ -1,0 +1,435 @@
+{
+  "definitions": [
+    {
+      "title": "Agrupacion Destacados",
+      "id": "agrupacion-destacados",
+      "model": "agrupacion-destacados",
+      "plugins": {
+        "da": {
+          "name": "agrupacion-destacados",
+          "type": "key-value-block"
+        }
+      }
+    },
+    {
+      "title": "Destacados Card",
+      "id": "destacados-card",
+      "model": "destacados-card",
+      "plugins": {
+        "da": {
+          "name": "destacados-card",
+          "type": "key-value-block"
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "agrupacion-destacados",
+      "fields": [
+        {
+          "component": "select",
+          "name": "columns",
+          "label": "Columns",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "1 column",
+              "value": "1"
+            },
+            {
+              "name": "2 columns",
+              "value": "2"
+            },
+            {
+              "name": "3 columns",
+              "value": "3"
+            }
+          ],
+          "value": "3",
+          "description": "Place the cards right after the group block, in the same section."
+        },
+        {
+          "component": "text",
+          "name": "id",
+          "label": "ID",
+          "valueType": "string",
+          "description": "Optional. Anchor id of the block."
+        }
+      ]
+    },
+    {
+      "id": "destacados-card",
+      "fields": [
+        {
+          "component": "text",
+          "name": "titleDescriptor",
+          "label": "Title descriptor",
+          "valueType": "string",
+          "description": "Short text above the title, in uppercase."
+        },
+        {
+          "component": "richtext",
+          "name": "title",
+          "label": "Title",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "titleLevel",
+          "label": "Title level",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "1"
+            },
+            {
+              "name": "H2",
+              "value": "2"
+            },
+            {
+              "name": "H3",
+              "value": "3"
+            },
+            {
+              "name": "H4",
+              "value": "4"
+            },
+            {
+              "name": "H5",
+              "value": "5"
+            },
+            {
+              "name": "H6",
+              "value": "6"
+            }
+          ],
+          "value": "3"
+        },
+        {
+          "component": "select",
+          "name": "titleSize",
+          "label": "Title size",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ]
+        },
+        {
+          "component": "text",
+          "name": "subtitle",
+          "label": "Subtitle",
+          "valueType": "string"
+        },
+        {
+          "component": "boolean",
+          "name": "showLine",
+          "label": "Show accent line",
+          "valueType": "boolean"
+        },
+        {
+          "component": "richtext",
+          "name": "standfirst",
+          "label": "Standfirst",
+          "valueType": "string"
+        },
+        {
+          "component": "text",
+          "name": "description",
+          "label": "Description",
+          "valueType": "string",
+          "description": "Highlighted line between the title and the text."
+        },
+        {
+          "component": "richtext",
+          "name": "text",
+          "label": "Text",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "linkStyle",
+          "label": "Link style",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Icon button",
+              "value": "icon"
+            },
+            {
+              "name": "Small button",
+              "value": "button"
+            },
+            {
+              "name": "Text link",
+              "value": "text-link"
+            }
+          ],
+          "value": "icon"
+        },
+        {
+          "component": "text",
+          "name": "linkText",
+          "label": "Link text",
+          "valueType": "string"
+        },
+        {
+          "component": "aem-content",
+          "name": "link",
+          "label": "Link",
+          "valueType": "string"
+        },
+        {
+          "component": "boolean",
+          "name": "linkTarget",
+          "label": "Open link in new tab",
+          "valueType": "boolean"
+        },
+        {
+          "component": "text",
+          "name": "linkIcon",
+          "label": "Link icon",
+          "valueType": "string",
+          "description": "Optional. Empty: the default arrow."
+        },
+        {
+          "component": "select",
+          "name": "knowMoreStyle",
+          "label": "Know more link style",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Text link",
+              "value": "text-link"
+            },
+            {
+              "name": "Small button",
+              "value": "button"
+            },
+            {
+              "name": "Icon button",
+              "value": "icon"
+            }
+          ],
+          "value": "text-link"
+        },
+        {
+          "component": "text",
+          "name": "knowMoreText",
+          "label": "Know more link text",
+          "valueType": "string"
+        },
+        {
+          "component": "aem-content",
+          "name": "knowMoreLink",
+          "label": "Know more link",
+          "valueType": "string"
+        },
+        {
+          "component": "boolean",
+          "name": "knowMoreTarget",
+          "label": "Open know more link in new tab",
+          "valueType": "boolean"
+        },
+        {
+          "component": "text",
+          "name": "knowMoreIcon",
+          "label": "Know more link icon",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "iconSet",
+          "label": "Icon set",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Icon",
+              "value": "icon"
+            },
+            {
+              "name": "Picto DSL",
+              "value": "pictoDSL"
+            },
+            {
+              "name": "Descriptor text",
+              "value": "descriptor"
+            },
+            {
+              "name": "None",
+              "value": "none"
+            }
+          ],
+          "value": "icon",
+          "description": "Content of the square."
+        },
+        {
+          "component": "text",
+          "name": "descriptor",
+          "label": "Square descriptor",
+          "valueType": "string",
+          "description": "Short text drawn in the square."
+        },
+        {
+          "component": "text",
+          "name": "icon",
+          "label": "Icon",
+          "valueType": "string",
+          "description": "Optional. It takes the place of the image in the square."
+        },
+        {
+          "component": "reference",
+          "name": "image",
+          "label": "Image",
+          "valueType": "string"
+        },
+        {
+          "component": "text",
+          "name": "alt",
+          "label": "Alternative text",
+          "valueType": "string",
+          "description": "Leave empty if the image is decorative."
+        },
+        {
+          "component": "select",
+          "name": "color",
+          "label": "Color",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "None",
+              "value": ""
+            },
+            {
+              "name": "yellow",
+              "value": "yellow"
+            },
+            {
+              "name": "cyan",
+              "value": "cyan"
+            },
+            {
+              "name": "orange",
+              "value": "orange"
+            },
+            {
+              "name": "bkj-yellow",
+              "value": "bkj-yellow"
+            },
+            {
+              "name": "bkj-turquoise",
+              "value": "bkj-turquoise"
+            },
+            {
+              "name": "bkj-blue",
+              "value": "bkj-blue"
+            },
+            {
+              "name": "bkj-red",
+              "value": "bkj-red"
+            },
+            {
+              "name": "gray-business",
+              "value": "gray-business"
+            },
+            {
+              "name": "gray",
+              "value": "gray"
+            },
+            {
+              "name": "light-grey",
+              "value": "light-grey"
+            },
+            {
+              "name": "green",
+              "value": "green"
+            },
+            {
+              "name": "ca-grey-input",
+              "value": "ca-grey-input"
+            },
+            {
+              "name": "bki-green",
+              "value": "bki-green"
+            },
+            {
+              "name": "bki-orange",
+              "value": "bki-orange"
+            }
+          ],
+          "value": ""
+        },
+        {
+          "component": "select",
+          "name": "appearance",
+          "label": "Appearance",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (shadow card)",
+              "value": ""
+            },
+            {
+              "name": "No shadow",
+              "value": "content-box--no-shadow"
+            },
+            {
+              "name": "Yellow background",
+              "value": "content-box--bg-yellow"
+            },
+            {
+              "name": "Cyan background",
+              "value": "content-box--bg-cyan"
+            },
+            {
+              "name": "Yellow line",
+              "value": "content-box--border-yellow"
+            },
+            {
+              "name": "Orange line",
+              "value": "content-box--border-orange"
+            },
+            {
+              "name": "Cyan line",
+              "value": "content-box--border-cyan"
+            },
+            {
+              "name": "Metric highlight",
+              "value": "content-box--metric-highlight"
+            }
+          ],
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "filters": []
+}

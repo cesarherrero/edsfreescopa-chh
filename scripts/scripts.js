@@ -14,6 +14,7 @@ import {
   toClassName,
   toCamelCase,
 } from './aem.js';
+import { getLanguageRoot, languageOf } from './cti-commons.js';
 
 export const NX_ORIGIN = 'https://da.live/nx';
 
@@ -173,7 +174,8 @@ export function decorateMain(main) {
  */
 async function loadEager(doc) {
   const root = getRootPath().substring(1);
-  doc.documentElement.lang = LANG_MAP[root] || 'en';
+  const languageRoot = getLanguageRoot();
+  doc.documentElement.lang = languageRoot ? languageOf(languageRoot) : LANG_MAP[root] || 'en';
   decorateTemplateAndTheme();
   if (getMetadata('breadcrumbs').toLowerCase() === 'true') {
     doc.body.dataset.breadcrumbs = true;

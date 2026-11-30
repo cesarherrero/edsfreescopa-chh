@@ -4,15 +4,13 @@
       "title": "Accordion",
       "id": "accordion",
       "model": "accordion",
-      "filter": "accordion",
       "plugins": {
         "da": {
           "name": "accordion",
-          "rows": 1,
-          "columns": 2
-          
+          "type": "key-value-block"
         }
-      }
+      },
+      "filter": "accordion"
     },
     {
       "title": "Accordion Item",
@@ -20,12 +18,16 @@
       "model": "accordion-item",
       "plugins": {
         "da": {
-          "name": "accordion-item",
-          "rows": 2,
-          "columns": 0,
+          "unsafeHTML": "<div><div></div><div></div></div>",
           "fields": [
-            { "name": "summary", "selector": "div:nth-child(1)"},
-            { "name": "text", "selector": "div:nth-child(2)"}
+            {
+              "name": "summary",
+              "selector": "div:nth-child(1)"
+            },
+            {
+              "name": "text",
+              "selector": "div:nth-child(2)"
+            }
           ]
         }
       }
@@ -33,22 +35,83 @@
   ],
   "models": [
     {
+      "id": "accordion",
+      "fields": [
+        {
+          "component": "boolean",
+          "name": "singleExpansion",
+          "label": "Single item expansion",
+          "valueType": "boolean",
+          "description": "Opening an item closes the others."
+        },
+        {
+          "component": "text",
+          "name": "expandedItems",
+          "label": "Expanded items",
+          "valueType": "string",
+          "description": "Positions of the items open on load, comma separated, e.g. 1,3."
+        },
+        {
+          "component": "select",
+          "name": "headingElement",
+          "label": "Heading element",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ],
+          "value": "h3"
+        },
+        {
+          "component": "boolean",
+          "name": "showMore",
+          "label": "Show more",
+          "valueType": "boolean",
+          "description": "Shows the first items and a Show more button."
+        },
+        {
+          "component": "text",
+          "name": "id",
+          "label": "ID",
+          "valueType": "string",
+          "description": "Optional. Anchor id of the block."
+        }
+      ]
+    },
+    {
       "id": "accordion-item",
       "fields": [
         {
-          "component": "richtext",
-          "valueType": "string",
+          "component": "text",
           "name": "summary",
-          "value": "",
-          "label": "Summary",
+          "label": "Title",
+          "valueType": "string",
           "required": true
         },
         {
           "component": "richtext",
           "name": "text",
-          "value": "",
-          "label": "Text",
+          "label": "Content",
           "valueType": "string",
+          "description": "Separate several text components of the panel with a horizontal line.",
           "required": true
         }
       ]

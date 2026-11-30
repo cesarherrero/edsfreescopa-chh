@@ -1,0 +1,398 @@
+{
+  "definitions": [
+    {
+      "title": "Mapa Web",
+      "id": "mapa-web",
+      "model": "mapa-web",
+      "plugins": {
+        "da": {
+          "name": "mapa-web",
+          "type": "key-value-block"
+        }
+      },
+      "filter": "mapa-web"
+    },
+    {
+      "title": "Section (manual)",
+      "id": "mapa-web-section",
+      "model": "mapa-web-section",
+      "plugins": {
+        "da": {
+          "unsafeHTML": "<div><div>section</div><div></div><div></div><div></div></div>",
+          "fields": [
+            {
+              "name": "title",
+              "selector": "div:nth-child(2)"
+            },
+            {
+              "name": "lineColor",
+              "selector": "div:nth-child(3)"
+            },
+            {
+              "name": "groups",
+              "selector": "div:nth-child(4)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Section (dynamic)",
+      "id": "mapa-web-pages",
+      "model": "mapa-web-pages",
+      "plugins": {
+        "da": {
+          "unsafeHTML": "<div><div>pages</div><div></div><div></div><div></div><div></div><div></div></div>",
+          "fields": [
+            {
+              "name": "title",
+              "selector": "div:nth-child(2)"
+            },
+            {
+              "name": "lineColor",
+              "selector": "div:nth-child(3)"
+            },
+            {
+              "name": "parent",
+              "selector": "div:nth-child(4)"
+            },
+            {
+              "name": "levels",
+              "selector": "div:nth-child(5)"
+            },
+            {
+              "name": "extras",
+              "selector": "div:nth-child(6)"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "mapa-web",
+      "fields": [
+        {
+          "component": "select",
+          "name": "mode",
+          "label": "Mode",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Manual (sections, subsections and links)",
+              "value": "manual"
+            },
+            {
+              "name": "Dynamic (sections built from pages)",
+              "value": "dynamic"
+            }
+          ],
+          "value": "manual",
+          "description": "Manual uses Section (manual) rows, Dynamic uses Section (dynamic) rows."
+        },
+        {
+          "component": "select",
+          "name": "titleLevel",
+          "label": "Title level",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "1"
+            },
+            {
+              "name": "H2",
+              "value": "2"
+            },
+            {
+              "name": "H3",
+              "value": "3"
+            },
+            {
+              "name": "H4",
+              "value": "4"
+            },
+            {
+              "name": "H5",
+              "value": "5"
+            },
+            {
+              "name": "H6",
+              "value": "6"
+            }
+          ],
+          "value": "2"
+        },
+        {
+          "component": "select",
+          "name": "titleSize",
+          "label": "Title size",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ]
+        },
+        {
+          "component": "select",
+          "name": "columns",
+          "label": "Row of maps",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "1 column",
+              "value": ""
+            },
+            {
+              "name": "2 columns",
+              "value": "2"
+            },
+            {
+              "name": "3 columns",
+              "value": "3"
+            },
+            {
+              "name": "4 columns",
+              "value": "4"
+            }
+          ],
+          "value": "",
+          "description": "Consecutive Mapa Web blocks with the same value share a row."
+        },
+        {
+          "component": "text",
+          "name": "id",
+          "label": "ID",
+          "valueType": "string",
+          "description": "Optional. Anchor id of the block."
+        }
+      ]
+    },
+    {
+      "id": "mapa-web-section",
+      "fields": [
+        {
+          "component": "text",
+          "name": "title",
+          "label": "Title",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "lineColor",
+          "label": "Line color",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (orange)",
+              "value": ""
+            },
+            {
+              "name": "cyan",
+              "value": "cyan"
+            },
+            {
+              "name": "yellow",
+              "value": "yellow"
+            },
+            {
+              "name": "gray-business",
+              "value": "gray-business"
+            },
+            {
+              "name": "gray-dark",
+              "value": "gray-dark"
+            },
+            {
+              "name": "bkj-yellow",
+              "value": "bkj-yellow"
+            },
+            {
+              "name": "bkj-turquoise",
+              "value": "bkj-turquoise"
+            },
+            {
+              "name": "bkj-blue",
+              "value": "bkj-blue"
+            },
+            {
+              "name": "ca-grey-input",
+              "value": "ca-grey-input"
+            },
+            {
+              "name": "bki-green",
+              "value": "bki-green"
+            },
+            {
+              "name": "bki-orange",
+              "value": "bki-orange"
+            },
+            {
+              "name": "green",
+              "value": "green"
+            },
+            {
+              "name": "ca-grey-dark",
+              "value": "ca-grey-dark"
+            },
+            {
+              "name": "gray-mute",
+              "value": "gray-mute"
+            }
+          ],
+          "value": ""
+        },
+        {
+          "component": "richtext",
+          "name": "groups",
+          "label": "Subsections and links",
+          "valueType": "string",
+          "description": "A paragraph (linked or not) per subsection followed by a bulleted list of links."
+        }
+      ]
+    },
+    {
+      "id": "mapa-web-pages",
+      "fields": [
+        {
+          "component": "text",
+          "name": "title",
+          "label": "Title",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "lineColor",
+          "label": "Line color",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (orange)",
+              "value": ""
+            },
+            {
+              "name": "cyan",
+              "value": "cyan"
+            },
+            {
+              "name": "yellow",
+              "value": "yellow"
+            },
+            {
+              "name": "gray-business",
+              "value": "gray-business"
+            },
+            {
+              "name": "gray-dark",
+              "value": "gray-dark"
+            },
+            {
+              "name": "bkj-yellow",
+              "value": "bkj-yellow"
+            },
+            {
+              "name": "bkj-turquoise",
+              "value": "bkj-turquoise"
+            },
+            {
+              "name": "bkj-blue",
+              "value": "bkj-blue"
+            },
+            {
+              "name": "ca-grey-input",
+              "value": "ca-grey-input"
+            },
+            {
+              "name": "bki-green",
+              "value": "bki-green"
+            },
+            {
+              "name": "bki-orange",
+              "value": "bki-orange"
+            },
+            {
+              "name": "green",
+              "value": "green"
+            },
+            {
+              "name": "ca-grey-dark",
+              "value": "ca-grey-dark"
+            },
+            {
+              "name": "gray-mute",
+              "value": "gray-mute"
+            }
+          ],
+          "value": ""
+        },
+        {
+          "component": "aem-content",
+          "name": "parent",
+          "label": "Parent page",
+          "valueType": "string",
+          "description": "Its child pages (query index) not hidden in navigation."
+        },
+        {
+          "component": "select",
+          "name": "levels",
+          "label": "Levels",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Links only (child pages)",
+              "value": "1"
+            },
+            {
+              "name": "Subsections and links (child and grandchild pages)",
+              "value": "2"
+            }
+          ],
+          "value": "1"
+        },
+        {
+          "component": "richtext",
+          "name": "extras",
+          "label": "Extra links",
+          "valueType": "string",
+          "description": "Optional bulleted list of links added after the pages."
+        }
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "id": "mapa-web",
+      "components": [
+        "mapa-web-section",
+        "mapa-web-pages"
+      ]
+    }
+  ]
+}

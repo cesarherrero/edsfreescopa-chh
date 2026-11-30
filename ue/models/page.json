@@ -23,6 +23,35 @@
           "name": "robots",
           "label": "Robots",
           "description": "Index control via robots"
+        },
+        {
+          "component": "text",
+          "name": "nav-title",
+          "label": "Navigation title",
+          "description": "Text of the page in the menu and the breadcrumb (Title when empty)."
+        },
+        {
+          "component": "boolean",
+          "name": "hide-in-nav",
+          "label": "Hide in navigation",
+          "description": "Leaves the page out of the simple menu of Header Navigation."
+        },
+        {
+          "component": "number",
+          "name": "nav-order",
+          "label": "Navigation order",
+          "description": "Position of the page among its siblings in the simple menu (the order of the pages in AEM Sites)."
+        },
+        {
+          "component": "select",
+          "name": "breadcrumbs",
+          "label": "Breadcrumb",
+          "description": "Usually set for a whole site or section with the bulk metadata sheet; set it to false to hide it on one page.",
+          "options": [
+            { "name": "Inherited", "value": "" },
+            { "name": "Show", "value": "true" },
+            { "name": "Hide on this page", "value": "false" }
+          ]
         }
       ]
     }

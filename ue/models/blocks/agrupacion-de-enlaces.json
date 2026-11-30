@@ -1,0 +1,752 @@
+{
+  "definitions": [
+    {
+      "title": "Agrupacion de Enlaces",
+      "id": "agrupacion-de-enlaces",
+      "model": "agrupacion-de-enlaces",
+      "plugins": {
+        "da": {
+          "name": "agrupacion-de-enlaces",
+          "type": "key-value-block"
+        }
+      }
+    },
+    {
+      "title": "Enlace Card",
+      "id": "enlace-card",
+      "model": "enlace-card",
+      "plugins": {
+        "da": {
+          "name": "enlace-card",
+          "type": "key-value-block"
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "agrupacion-de-enlaces",
+      "fields": [
+        {
+          "component": "select",
+          "name": "variant",
+          "label": "Variant",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Link list (default)",
+              "value": "list"
+            },
+            {
+              "name": "Download box (Enlaces de Descarga)",
+              "value": "download-box"
+            },
+            {
+              "name": "Download documents (Grupo enlaces de descarga)",
+              "value": "download-docs"
+            },
+            {
+              "name": "Anchor box (Anchor List Box)",
+              "value": "anchor-box"
+            },
+            {
+              "name": "Home documents (Documents Home)",
+              "value": "home-documents"
+            },
+            {
+              "name": "Last updates (dv-last updates)",
+              "value": "last-updates"
+            }
+          ],
+          "value": "list",
+          "description": "Place the cards right after the group block, in the same section. Last updates lists the last modified pages of the site and needs no cards."
+        },
+        {
+          "component": "text",
+          "name": "listType",
+          "label": "List CSS class",
+          "valueType": "string",
+          "condition": {
+            "in": [
+              {
+                "var": "variant"
+              },
+              [
+                "list"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "text",
+          "name": "analyticsName",
+          "label": "Analytics name",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "columns",
+          "label": "Columns",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "1 column",
+              "value": "1"
+            },
+            {
+              "name": "2 columns",
+              "value": "2"
+            },
+            {
+              "name": "3 columns",
+              "value": "3"
+            }
+          ],
+          "value": "2",
+          "condition": {
+            "in": [
+              {
+                "var": "variant"
+              },
+              [
+                "list",
+                "download-box",
+                "home-documents"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "select",
+          "name": "spacing",
+          "label": "Spacing",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (mb-40)",
+              "value": "mb-40"
+            },
+            {
+              "name": "None (mb-0)",
+              "value": "mb-0"
+            }
+          ],
+          "value": "mb-40",
+          "condition": {
+            "in": [
+              {
+                "var": "variant"
+              },
+              [
+                "list",
+                "download-box",
+                "home-documents"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "select",
+          "name": "docsColumns",
+          "label": "Columns",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "1 column",
+              "value": "1"
+            },
+            {
+              "name": "2 columns",
+              "value": "2"
+            },
+            {
+              "name": "3 columns",
+              "value": "3"
+            }
+          ],
+          "value": "2",
+          "condition": {
+            "in": [
+              {
+                "var": "variant"
+              },
+              [
+                "download-docs"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "select",
+          "name": "anchorColumns",
+          "label": "Columns",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "1 column",
+              "value": "1"
+            },
+            {
+              "name": "2 columns",
+              "value": "2"
+            },
+            {
+              "name": "3 columns",
+              "value": "3"
+            }
+          ],
+          "value": "3",
+          "condition": {
+            "in": [
+              {
+                "var": "variant"
+              },
+              [
+                "anchor-box"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "select",
+          "name": "anchorSpacing",
+          "label": "Spacing",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (mb-40)",
+              "value": "mb-40"
+            },
+            {
+              "name": "None (mb-0)",
+              "value": "mb-0"
+            }
+          ],
+          "value": "mb-40",
+          "condition": {
+            "in": [
+              {
+                "var": "variant"
+              },
+              [
+                "anchor-box"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "boolean",
+          "name": "boxBorder",
+          "label": "Box border",
+          "valueType": "boolean",
+          "condition": {
+            "in": [
+              {
+                "var": "variant"
+              },
+              [
+                "download-box"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "boolean",
+          "name": "greyBand",
+          "label": "Grey band",
+          "valueType": "boolean",
+          "condition": {
+            "in": [
+              {
+                "var": "variant"
+              },
+              [
+                "download-box"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "select",
+          "name": "boxBackground",
+          "label": "Box background",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "None",
+              "value": ""
+            },
+            {
+              "name": "Light cyan",
+              "value": "cyan"
+            },
+            {
+              "name": "Light yellow",
+              "value": "yellow"
+            },
+            {
+              "name": "Light orange",
+              "value": "orange"
+            },
+            {
+              "name": "Light grey",
+              "value": "light-grey-100"
+            }
+          ],
+          "value": "",
+          "condition": {
+            "in": [
+              {
+                "var": "variant"
+              },
+              [
+                "download-box"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "select",
+          "name": "titleSize",
+          "label": "Title size of the links",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ],
+          "value": "h5"
+        },
+        {
+          "component": "text",
+          "name": "documentsTitle",
+          "label": "Documents title",
+          "valueType": "string",
+          "condition": {
+            "in": [
+              {
+                "var": "variant"
+              },
+              [
+                "home-documents"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "text",
+          "name": "updatesTitle",
+          "label": "Title",
+          "valueType": "string",
+          "condition": {
+            "in": [
+              {
+                "var": "variant"
+              },
+              [
+                "last-updates"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "aem-content",
+          "name": "updatesRoot",
+          "label": "Root page",
+          "valueType": "string",
+          "condition": {
+            "in": [
+              {
+                "var": "variant"
+              },
+              [
+                "last-updates"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "text",
+          "name": "updatesLimit",
+          "label": "Number of pages",
+          "valueType": "string",
+          "description": "Default 10, max 50.",
+          "condition": {
+            "in": [
+              {
+                "var": "variant"
+              },
+              [
+                "last-updates"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "text",
+          "name": "id",
+          "label": "ID",
+          "valueType": "string",
+          "description": "Optional. Anchor id of the block."
+        },
+        {
+          "component": "richtext",
+          "name": "title",
+          "label": "Title",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "titleType",
+          "label": "Title type / size",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ]
+        },
+        {
+          "component": "select",
+          "name": "titleLevel",
+          "label": "Title level",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (H2)",
+              "value": ""
+            },
+            {
+              "name": "H1",
+              "value": "1"
+            },
+            {
+              "name": "H2",
+              "value": "2"
+            },
+            {
+              "name": "H3",
+              "value": "3"
+            },
+            {
+              "name": "H4",
+              "value": "4"
+            },
+            {
+              "name": "H5",
+              "value": "5"
+            },
+            {
+              "name": "H6",
+              "value": "6"
+            }
+          ]
+        },
+        {
+          "component": "text",
+          "name": "titleDescriptor",
+          "label": "Title descriptor",
+          "valueType": "string",
+          "description": "Short text above the title, in uppercase."
+        },
+        {
+          "component": "select",
+          "name": "titleDescriptorLevel",
+          "label": "Title descriptor level",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "1"
+            },
+            {
+              "name": "H2",
+              "value": "2"
+            },
+            {
+              "name": "H3",
+              "value": "3"
+            },
+            {
+              "name": "H4",
+              "value": "4"
+            },
+            {
+              "name": "H5",
+              "value": "5"
+            },
+            {
+              "name": "H6",
+              "value": "6"
+            },
+            {
+              "name": "Paragraph",
+              "value": "p"
+            }
+          ],
+          "value": "1"
+        },
+        {
+          "component": "select",
+          "name": "titleDescriptorSize",
+          "label": "Title descriptor size",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ],
+          "value": "h6"
+        },
+        {
+          "component": "richtext",
+          "name": "titleSubtitle",
+          "label": "Title subtitle",
+          "valueType": "string"
+        },
+        {
+          "component": "richtext",
+          "name": "titleStandfirst",
+          "label": "Title standfirst",
+          "valueType": "string"
+        },
+        {
+          "component": "boolean",
+          "name": "titleShowLine",
+          "label": "Show accent line",
+          "valueType": "boolean"
+        },
+        {
+          "component": "text",
+          "name": "titleId",
+          "label": "Title ID",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "titleVariant",
+          "label": "Title style: variant",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "Secondary",
+              "value": "title--secondary"
+            }
+          ]
+        },
+        {
+          "component": "select",
+          "name": "titleLineColor",
+          "label": "Title style: line color",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (orange)",
+              "value": ""
+            },
+            {
+              "name": "cyan",
+              "value": "title--cyan"
+            },
+            {
+              "name": "yellow",
+              "value": "title--yellow"
+            },
+            {
+              "name": "gray-business",
+              "value": "title--gray-business"
+            },
+            {
+              "name": "gray-dark",
+              "value": "title--gray-dark"
+            },
+            {
+              "name": "bkj-yellow",
+              "value": "title--bkj-yellow"
+            },
+            {
+              "name": "bkj-turquoise",
+              "value": "title--bkj-turquoise"
+            },
+            {
+              "name": "bkj-blue",
+              "value": "title--bkj-blue"
+            },
+            {
+              "name": "ca-grey-input",
+              "value": "title--ca-grey-input"
+            },
+            {
+              "name": "bki-green",
+              "value": "title--bki-green"
+            },
+            {
+              "name": "bki-orange",
+              "value": "title--bki-orange"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enlace-card",
+      "fields": [
+        {
+          "component": "text",
+          "name": "title",
+          "label": "Title",
+          "valueType": "string"
+        },
+        {
+          "component": "text",
+          "name": "linkText",
+          "label": "Link text",
+          "valueType": "string"
+        },
+        {
+          "component": "aem-content",
+          "name": "link",
+          "label": "Link",
+          "valueType": "string",
+          "description": "A page, a document of the DAM or an external URL."
+        },
+        {
+          "component": "boolean",
+          "name": "linkTarget",
+          "label": "Open link in new tab",
+          "valueType": "boolean"
+        },
+        {
+          "component": "text",
+          "name": "icon",
+          "label": "Icon",
+          "valueType": "string",
+          "description": "Icon name of the design system."
+        },
+        {
+          "component": "select",
+          "name": "colorModifier",
+          "label": "Color",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "None",
+              "value": ""
+            },
+            {
+              "name": "Yellow",
+              "value": "yellow"
+            },
+            {
+              "name": "Orange",
+              "value": "orange"
+            },
+            {
+              "name": "Cyan",
+              "value": "cyan"
+            },
+            {
+              "name": "Blue fourth (anchor box)",
+              "value": "bluefourth"
+            },
+            {
+              "name": "Yellow 100 (anchor box)",
+              "value": "yellow-100"
+            },
+            {
+              "name": "Orange 50 (anchor box)",
+              "value": "orange-50"
+            }
+          ],
+          "value": ""
+        },
+        {
+          "component": "text",
+          "name": "detailIcon",
+          "label": "Detail icon",
+          "valueType": "string",
+          "description": "Optional. Icon on the right of the link."
+        },
+        {
+          "component": "boolean",
+          "name": "hiddenLinkText",
+          "label": "Hide link text",
+          "valueType": "boolean",
+          "description": "Only the icon is visible; the text is read by screen readers."
+        }
+      ]
+    }
+  ],
+  "filters": []
+}

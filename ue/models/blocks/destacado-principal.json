@@ -1,0 +1,624 @@
+{
+  "definitions": [
+    {
+      "title": "Destacado Principal",
+      "id": "destacado-principal",
+      "model": "destacado-principal",
+      "plugins": {
+        "da": {
+          "name": "destacado-principal",
+          "type": "key-value-block"
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "destacado-principal",
+      "fields": [
+        {
+          "component": "select",
+          "name": "presentation",
+          "label": "Presentation",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Text",
+              "value": "standard"
+            },
+            {
+              "name": "Centered text",
+              "value": "centered"
+            },
+            {
+              "name": "Image left",
+              "value": "image-left"
+            },
+            {
+              "name": "Image right",
+              "value": "image-right"
+            },
+            {
+              "name": "Large image, left",
+              "value": "image-big"
+            },
+            {
+              "name": "Small image, long text and buttons below",
+              "value": "image-buttons-bottom"
+            },
+            {
+              "name": "Sticky desktop",
+              "value": "sticky-desktop"
+            },
+            {
+              "name": "Sticky desktop and mobile",
+              "value": "sticky-all"
+            },
+            {
+              "name": "Rotating text",
+              "value": "rotating"
+            }
+          ],
+          "value": "standard"
+        },
+        {
+          "component": "text",
+          "name": "rotatingText",
+          "label": "Rotating text",
+          "valueType": "string",
+          "condition": {
+            "===": [
+              {
+                "var": "presentation"
+              },
+              "rotating"
+            ]
+          }
+        },
+        {
+          "component": "select",
+          "name": "rotatingMode",
+          "label": "Rotating mode",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Enter once",
+              "value": "once"
+            },
+            {
+              "name": "Continuous loop",
+              "value": "loop"
+            },
+            {
+              "name": "Cross once",
+              "value": "no-infinite"
+            }
+          ],
+          "value": "once",
+          "condition": {
+            "===": [
+              {
+                "var": "presentation"
+              },
+              "rotating"
+            ]
+          }
+        },
+        {
+          "component": "select",
+          "name": "rotatingSpeed",
+          "label": "Rotating speed",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Very slow",
+              "value": "xslow"
+            },
+            {
+              "name": "Slow",
+              "value": "slow"
+            },
+            {
+              "name": "Normal",
+              "value": "normal"
+            },
+            {
+              "name": "Fast",
+              "value": "fast"
+            },
+            {
+              "name": "Very fast",
+              "value": "xfast"
+            }
+          ],
+          "value": "normal",
+          "condition": {
+            "===": [
+              {
+                "var": "presentation"
+              },
+              "rotating"
+            ]
+          }
+        },
+        {
+          "component": "select",
+          "name": "color",
+          "label": "Color",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "None",
+              "value": ""
+            },
+            {
+              "name": "White",
+              "value": "white"
+            },
+            {
+              "name": "Yellow",
+              "value": "yellow"
+            },
+            {
+              "name": "Cyan",
+              "value": "cyan"
+            },
+            {
+              "name": "Orange",
+              "value": "orange"
+            },
+            {
+              "name": "Grey",
+              "value": "light-grey"
+            }
+          ],
+          "value": ""
+        },
+        {
+          "component": "boolean",
+          "name": "padding",
+          "label": "Inner padding",
+          "valueType": "boolean"
+        },
+        {
+          "component": "boolean",
+          "name": "showClose",
+          "label": "Show close button",
+          "valueType": "boolean"
+        },
+        {
+          "component": "text",
+          "name": "id",
+          "label": "ID",
+          "valueType": "string",
+          "description": "Optional. Anchor id of the block."
+        },
+        {
+          "component": "richtext",
+          "name": "title",
+          "label": "Title",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "titleType",
+          "label": "Title type / size",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ]
+        },
+        {
+          "component": "select",
+          "name": "titleLevel",
+          "label": "Title level",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (H2)",
+              "value": ""
+            },
+            {
+              "name": "H1",
+              "value": "1"
+            },
+            {
+              "name": "H2",
+              "value": "2"
+            },
+            {
+              "name": "H3",
+              "value": "3"
+            },
+            {
+              "name": "H4",
+              "value": "4"
+            },
+            {
+              "name": "H5",
+              "value": "5"
+            },
+            {
+              "name": "H6",
+              "value": "6"
+            }
+          ]
+        },
+        {
+          "component": "text",
+          "name": "titleDescriptor",
+          "label": "Title descriptor",
+          "valueType": "string",
+          "description": "Short text above the title, in uppercase."
+        },
+        {
+          "component": "select",
+          "name": "titleDescriptorLevel",
+          "label": "Title descriptor level",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "1"
+            },
+            {
+              "name": "H2",
+              "value": "2"
+            },
+            {
+              "name": "H3",
+              "value": "3"
+            },
+            {
+              "name": "H4",
+              "value": "4"
+            },
+            {
+              "name": "H5",
+              "value": "5"
+            },
+            {
+              "name": "H6",
+              "value": "6"
+            },
+            {
+              "name": "Paragraph",
+              "value": "p"
+            }
+          ],
+          "value": "1"
+        },
+        {
+          "component": "select",
+          "name": "titleDescriptorSize",
+          "label": "Title descriptor size",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ],
+          "value": "h6"
+        },
+        {
+          "component": "richtext",
+          "name": "titleSubtitle",
+          "label": "Title subtitle",
+          "valueType": "string"
+        },
+        {
+          "component": "richtext",
+          "name": "titleStandfirst",
+          "label": "Title standfirst",
+          "valueType": "string"
+        },
+        {
+          "component": "boolean",
+          "name": "titleShowLine",
+          "label": "Show accent line",
+          "valueType": "boolean"
+        },
+        {
+          "component": "text",
+          "name": "titleId",
+          "label": "Title ID",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "titleVariant",
+          "label": "Title style: variant",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "Secondary",
+              "value": "title--secondary"
+            }
+          ]
+        },
+        {
+          "component": "select",
+          "name": "titleLineColor",
+          "label": "Title style: line color",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (orange)",
+              "value": ""
+            },
+            {
+              "name": "cyan",
+              "value": "title--cyan"
+            },
+            {
+              "name": "yellow",
+              "value": "title--yellow"
+            },
+            {
+              "name": "gray-business",
+              "value": "title--gray-business"
+            },
+            {
+              "name": "gray-dark",
+              "value": "title--gray-dark"
+            },
+            {
+              "name": "bkj-yellow",
+              "value": "title--bkj-yellow"
+            },
+            {
+              "name": "bkj-turquoise",
+              "value": "title--bkj-turquoise"
+            },
+            {
+              "name": "bkj-blue",
+              "value": "title--bkj-blue"
+            },
+            {
+              "name": "ca-grey-input",
+              "value": "title--ca-grey-input"
+            },
+            {
+              "name": "bki-green",
+              "value": "title--bki-green"
+            },
+            {
+              "name": "bki-orange",
+              "value": "title--bki-orange"
+            }
+          ]
+        },
+        {
+          "component": "reference",
+          "name": "image",
+          "label": "Image",
+          "valueType": "string",
+          "condition": {
+            "in": [
+              {
+                "var": "presentation"
+              },
+              [
+                "image-left",
+                "image-right",
+                "image-big",
+                "image-buttons-bottom"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "text",
+          "name": "imageAlt",
+          "label": "Image alternative text",
+          "valueType": "string",
+          "description": "Leave empty if the image is decorative.",
+          "condition": {
+            "in": [
+              {
+                "var": "presentation"
+              },
+              [
+                "image-left",
+                "image-right",
+                "image-big",
+                "image-buttons-bottom"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "text",
+          "name": "imageTitle",
+          "label": "Image caption",
+          "valueType": "string",
+          "condition": {
+            "in": [
+              {
+                "var": "presentation"
+              },
+              [
+                "image-left",
+                "image-right",
+                "image-big",
+                "image-buttons-bottom"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "boolean",
+          "name": "imageDisplayPopupTitle",
+          "label": "Display caption as pop-up",
+          "valueType": "boolean",
+          "condition": {
+            "in": [
+              {
+                "var": "presentation"
+              },
+              [
+                "image-left",
+                "image-right",
+                "image-big",
+                "image-buttons-bottom"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "aem-content",
+          "name": "imageLink",
+          "label": "Image link",
+          "valueType": "string",
+          "condition": {
+            "in": [
+              {
+                "var": "presentation"
+              },
+              [
+                "image-left",
+                "image-right",
+                "image-big",
+                "image-buttons-bottom"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "boolean",
+          "name": "imageLinkNewTab",
+          "label": "Open image link in new tab",
+          "valueType": "boolean",
+          "condition": {
+            "in": [
+              {
+                "var": "presentation"
+              },
+              [
+                "image-left",
+                "image-right",
+                "image-big",
+                "image-buttons-bottom"
+              ]
+            ]
+          }
+        },
+        {
+          "component": "aem-content",
+          "name": "primaryLink",
+          "label": "Primary link",
+          "valueType": "string"
+        },
+        {
+          "component": "text",
+          "name": "primaryLinkText",
+          "label": "Primary link text",
+          "valueType": "string"
+        },
+        {
+          "component": "boolean",
+          "name": "primaryLinkNewTab",
+          "label": "Open primary link in new tab",
+          "valueType": "boolean"
+        },
+        {
+          "component": "text",
+          "name": "primaryLinkIcon",
+          "label": "Primary link icon",
+          "valueType": "string",
+          "description": "Optional. Icon name of the design system, e.g. arrow-right-16."
+        },
+        {
+          "component": "text",
+          "name": "primaryLinkAccessibilityLabel",
+          "label": "Primary link accessibility label",
+          "valueType": "string"
+        },
+        {
+          "component": "aem-content",
+          "name": "secondaryLink",
+          "label": "Secondary link",
+          "valueType": "string"
+        },
+        {
+          "component": "text",
+          "name": "secondaryLinkText",
+          "label": "Secondary link text",
+          "valueType": "string"
+        },
+        {
+          "component": "boolean",
+          "name": "secondaryLinkNewTab",
+          "label": "Open secondary link in new tab",
+          "valueType": "boolean"
+        },
+        {
+          "component": "text",
+          "name": "secondaryLinkIcon",
+          "label": "Secondary link icon",
+          "valueType": "string",
+          "description": "Optional. Icon name of the design system, e.g. arrow-right-16."
+        },
+        {
+          "component": "text",
+          "name": "secondaryLinkAccessibilityLabel",
+          "label": "Secondary link accessibility label",
+          "valueType": "string"
+        }
+      ]
+    }
+  ],
+  "filters": []
+}

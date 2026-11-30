@@ -1,0 +1,234 @@
+{
+  "definitions": [
+    {
+      "title": "Agrupacion Destacados Imagen Animada",
+      "id": "agrupacion-destacados-imagen-animada",
+      "model": "agrupacion-destacados-imagen-animada",
+      "plugins": {
+        "da": {
+          "name": "agrupacion-destacados-imagen-animada",
+          "type": "key-value-block"
+        }
+      }
+    },
+    {
+      "title": "Destacados Imagen Animada Card",
+      "id": "destacados-imagen-animada-card",
+      "model": "destacados-imagen-animada-card",
+      "plugins": {
+        "da": {
+          "name": "destacados-imagen-animada-card",
+          "type": "key-value-block"
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "agrupacion-destacados-imagen-animada",
+      "fields": [
+        {
+          "component": "boolean",
+          "name": "fixedImage",
+          "label": "Fixed image",
+          "valueType": "boolean",
+          "description": "The image stays on top instead of being animated. Place the cards right after the group block, in the same section."
+        },
+        {
+          "component": "text",
+          "name": "id",
+          "label": "ID",
+          "valueType": "string",
+          "description": "Optional. Anchor id of the block."
+        }
+      ]
+    },
+    {
+      "id": "destacados-imagen-animada-card",
+      "fields": [
+        {
+          "component": "richtext",
+          "name": "title",
+          "label": "Title",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "titleLevel",
+          "label": "Title level",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "H1",
+              "value": "1"
+            },
+            {
+              "name": "H2",
+              "value": "2"
+            },
+            {
+              "name": "H3",
+              "value": "3"
+            },
+            {
+              "name": "H4",
+              "value": "4"
+            },
+            {
+              "name": "H5",
+              "value": "5"
+            },
+            {
+              "name": "H6",
+              "value": "6"
+            }
+          ]
+        },
+        {
+          "component": "select",
+          "name": "titleSize",
+          "label": "Title size",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ]
+        },
+        {
+          "component": "text",
+          "name": "subtitle",
+          "label": "Subtitle",
+          "valueType": "string"
+        },
+        {
+          "component": "richtext",
+          "name": "text",
+          "label": "Text",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "linkStyle",
+          "label": "Link style",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Small button",
+              "value": "button"
+            },
+            {
+              "name": "Text link",
+              "value": "text-link"
+            },
+            {
+              "name": "Icon button",
+              "value": "icon"
+            }
+          ],
+          "value": "button"
+        },
+        {
+          "component": "text",
+          "name": "linkText",
+          "label": "Link text",
+          "valueType": "string"
+        },
+        {
+          "component": "aem-content",
+          "name": "link",
+          "label": "Link",
+          "valueType": "string"
+        },
+        {
+          "component": "boolean",
+          "name": "linkTarget",
+          "label": "Open link in new tab",
+          "valueType": "boolean"
+        },
+        {
+          "component": "select",
+          "name": "knowMoreStyle",
+          "label": "Know more link style",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Text link",
+              "value": "text-link"
+            },
+            {
+              "name": "Small button",
+              "value": "button"
+            },
+            {
+              "name": "Icon button",
+              "value": "icon"
+            }
+          ],
+          "value": "text-link"
+        },
+        {
+          "component": "text",
+          "name": "knowMoreText",
+          "label": "Know more link text",
+          "valueType": "string"
+        },
+        {
+          "component": "aem-content",
+          "name": "knowMoreLink",
+          "label": "Know more link",
+          "valueType": "string"
+        },
+        {
+          "component": "boolean",
+          "name": "knowMoreTarget",
+          "label": "Open know more link in new tab",
+          "valueType": "boolean"
+        },
+        {
+          "component": "reference",
+          "name": "image",
+          "label": "Image",
+          "valueType": "string"
+        },
+        {
+          "component": "text",
+          "name": "alt",
+          "label": "Alternative text",
+          "valueType": "string",
+          "description": "Leave empty if the image is decorative."
+        }
+      ]
+    }
+  ],
+  "filters": []
+}

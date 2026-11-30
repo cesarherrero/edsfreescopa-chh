@@ -1,0 +1,155 @@
+{
+  "definitions": [
+    {
+      "title": "Header Navigation",
+      "id": "header-navigation",
+      "model": "header-navigation",
+      "filter": "header-navigation",
+      "plugins": {
+        "da": {
+          "name": "header-navigation",
+          "type": "key-value-block"
+        }
+      }
+    },
+    {
+      "title": "Header Navigation Item",
+      "id": "header-navigation-item",
+      "model": "header-navigation-item",
+      "plugins": {
+        "da": {
+          "unsafeHTML": "<div><div>item</div><div></div><div>link</div><div></div><div></div><div></div><div></div></div>",
+          "fields": [
+            { "name": "title", "selector": "div:nth-child(2)" },
+            { "name": "type", "selector": "div:nth-child(3)" },
+            { "name": "link", "selector": "div:nth-child(4)" },
+            { "name": "column1", "selector": "div:nth-child(5)" },
+            { "name": "column2", "selector": "div:nth-child(6)" },
+            { "name": "column3", "selector": "div:nth-child(7)" }
+          ]
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "header-navigation",
+      "fields": [
+        {
+          "component": "select",
+          "name": "menuType",
+          "label": "Menu type",
+          "description": "Composed: add Header Navigation Item entries inside. Simple: the child pages of the navigation root.",
+          "valueType": "string",
+          "value": "composed",
+          "options": [
+            { "name": "Composed (Header Navigation Item entries)", "value": "composed" },
+            { "name": "Simple (child pages of a page)", "value": "simple" }
+          ]
+        },
+        {
+          "component": "text",
+          "name": "navigationRoot",
+          "label": "Navigation root",
+          "description": "The menu shows the child pages of this page (query index of the site), ordered by their Nav Order metadata. Pages with Hide In Nav are left out; the text is their Nav Title (or Title).",
+          "valueType": "string",
+          "condition": { "===": [{ "var": "menuType" }, "simple"] }
+        },
+        {
+          "component": "reference",
+          "name": "logo",
+          "label": "Logo",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "logoFormat",
+          "label": "Logo format",
+          "description": "Size of the logo box, as in the current web.",
+          "valueType": "string",
+          "value": "standard",
+          "options": [
+            { "name": "Standard (202 x 30)", "value": "standard" },
+            { "name": "Luxembourg (173 x 55, with claim)", "value": "luxemburgo" }
+          ]
+        },
+        {
+          "component": "text",
+          "name": "logoAlt",
+          "label": "Alternative text",
+          "description": "Text read by screen readers, e.g. Bankinter inicio.",
+          "valueType": "string",
+          "required": true
+        },
+        {
+          "component": "text",
+          "name": "logoLink",
+          "label": "Logo link",
+          "description": "A page of the site (usually the home page) or an external URL.",
+          "valueType": "string"
+        }
+      ]
+    },
+    {
+      "id": "header-navigation-item",
+      "fields": [
+        {
+          "component": "text",
+          "name": "title",
+          "label": "Title",
+          "description": "Text of the menu entry. For a link, leave empty to use the text of the link.",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "type",
+          "label": "Type",
+          "valueType": "string",
+          "value": "link",
+          "options": [
+            { "name": "Link to a page", "value": "link" },
+            { "name": "Dropdown with links", "value": "dropdown" }
+          ]
+        },
+        {
+          "component": "text",
+          "name": "link",
+          "label": "Page",
+          "description": "A page of the site or an external URL.",
+          "valueType": "string",
+          "condition": { "===": [{ "var": "type" }, "link"] }
+        },
+        {
+          "component": "richtext",
+          "name": "column1",
+          "label": "Column 1 - Productos",
+          "description": "First paragraph: column title (cyan line; Productos when empty). Then a bulleted list with one link per item. A column without links is not shown.",
+          "valueType": "string",
+          "condition": { "===": [{ "var": "type" }, "dropdown"] }
+        },
+        {
+          "component": "richtext",
+          "name": "column2",
+          "label": "Column 2 - Herramientas",
+          "description": "First paragraph: column title (yellow line; Herramientas when empty). Then a bulleted list with one link per item.",
+          "valueType": "string",
+          "condition": { "===": [{ "var": "type" }, "dropdown"] }
+        },
+        {
+          "component": "richtext",
+          "name": "column3",
+          "label": "Column 3 - Te interesa",
+          "description": "First paragraph: column title (orange line; Te interesa when empty). Then a bulleted list with one link per item.",
+          "valueType": "string",
+          "condition": { "===": [{ "var": "type" }, "dropdown"] }
+        }
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "id": "header-navigation",
+      "components": ["header-navigation-item"]
+    }
+  ]
+}

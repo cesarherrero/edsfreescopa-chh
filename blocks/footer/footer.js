@@ -1,39 +1,27 @@
-import { getMetadata } from '../../scripts/aem.js';
+/*
+ * Footer: the equivalent of the footer experience fragment of the AEM page template. Loads the
+ * footer document (metadata "footer", else <language root>/footer) and renders its blocks (Footer
+ * Simple, Footer Footer...) as AEM renders the fragment.
+ */
+import { getMetadata, loadCSS } from '../../scripts/aem.js';
+import { getLanguageRoot } from '../../scripts/cti-commons.js';
 import { loadFragment } from '../fragment/fragment.js';
 import { getRootPath } from '../../scripts/scripts.js';
 
-/**
- * loads and decorates the footer
- * @param {Element} block The footer block element
- */
+// same order as in the AEM site CSS, whatever the order of the blocks in the footer document
+const CSS_ORDER = ['footer-footer', 'footer-simple'];
+
 export default async function decorate(block) {
-  const langRoot = getRootPath();
+  CSS_ORDER.forEach((name) => loadCSS(`${window.hlx.codeBasePath}/blocks/${name}/${name}.css`));
   const footerMeta = getMetadata('footer');
-  let footerPath = footerMeta ? new URL(footerMeta, window.location).pathname : '/footer';
-  if (langRoot && !footerPath.startsWith(`${langRoot}/`)) {
-    footerPath = `${langRoot}${footerPath}`;
-  }
+  const footerPath = footerMeta
+    ? new URL(footerMeta, window.location).pathname
+    : `${getLanguageRoot() || getRootPath()}/footer`;
   const fragment = await loadFragment(footerPath);
 
-  // decorate footer DOM
   block.textContent = '';
-  const footer = document.createElement('div');
-  while (fragment.firstElementChild) footer.append(fragment.firstElementChild);
-
-  // Add accessibility labels to all footer links without text content
-  const footerLinks = footer.querySelectorAll('a');
-  footerLinks.forEach((link) => {
-    if (!link.textContent.trim() && !link.getAttribute('aria-label')) {
-      // Check if link contains an image to determine appropriate label
-      const img = link.querySelector('img');
-      if (img) {
-        const altText = img.getAttribute('alt');
-        link.setAttribute('aria-label', altText || 'Home - Frescopa');
-      } else {
-        link.setAttribute('aria-label', 'Home - Frescopa');
-      }
-    }
-  });
-
-  block.append(footer);
+  // the legacy .footer rules belong to the white footer inside, not to the block element
+  block.classList.remove('footer');
+  block.classList.add('cmp-experiencefragment', 'cmp-experiencefragment--footer');
+  if (fragment) block.append(...fragment.childNodes);
 }

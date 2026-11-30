@@ -195,17 +195,33 @@ body:not(.appear) {
   display: none;
 }
 
-header {
-  height: var(--nav-height);
+/* Room of the header, loaded after the content (header experience fragment of bankinter.lu): logo
+   row of the Luxembourg format, top band from 1200px and the breadcrumb row when the page has one */
+body > header {
+  min-height: 70px;
 }
 
-header .header,
-footer .footer {
+body[data-breadcrumbs] > header {
+  min-height: 138px;
+}
+
+@media (width >= 1200px) {
+  body > header {
+    min-height: 106px;
+  }
+
+  body[data-breadcrumbs] > header {
+    min-height: 174px;
+  }
+}
+
+body > header > .header,
+body > footer > .footer {
   visibility: hidden;
 }
 
-header .header[data-block-status="loaded"],
-footer .footer[data-block-status="loaded"] {
+body > header > .header[data-block-status="loaded"],
+body > footer > .footer[data-block-status="loaded"] {
   visibility: visible;
 }
 

@@ -1,0 +1,270 @@
+{
+  "definitions": [
+    {
+      "title": "Title",
+      "id": "title",
+      "model": "title",
+      "plugins": {
+        "da": {
+          "name": "title",
+          "type": "key-value-block"
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "title",
+      "fields": [
+        {
+          "component": "richtext",
+          "name": "title",
+          "label": "Title",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "titleType",
+          "label": "Title type / size",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ]
+        },
+        {
+          "component": "select",
+          "name": "titleLevel",
+          "label": "Title level",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (H2)",
+              "value": ""
+            },
+            {
+              "name": "H1",
+              "value": "1"
+            },
+            {
+              "name": "H2",
+              "value": "2"
+            },
+            {
+              "name": "H3",
+              "value": "3"
+            },
+            {
+              "name": "H4",
+              "value": "4"
+            },
+            {
+              "name": "H5",
+              "value": "5"
+            },
+            {
+              "name": "H6",
+              "value": "6"
+            }
+          ]
+        },
+        {
+          "component": "text",
+          "name": "titleDescriptor",
+          "label": "Title descriptor",
+          "valueType": "string",
+          "description": "Short text above the title, in uppercase."
+        },
+        {
+          "component": "select",
+          "name": "titleDescriptorLevel",
+          "label": "Title descriptor level",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "1"
+            },
+            {
+              "name": "H2",
+              "value": "2"
+            },
+            {
+              "name": "H3",
+              "value": "3"
+            },
+            {
+              "name": "H4",
+              "value": "4"
+            },
+            {
+              "name": "H5",
+              "value": "5"
+            },
+            {
+              "name": "H6",
+              "value": "6"
+            },
+            {
+              "name": "Paragraph",
+              "value": "p"
+            }
+          ],
+          "value": "1"
+        },
+        {
+          "component": "select",
+          "name": "titleDescriptorSize",
+          "label": "Title descriptor size",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ],
+          "value": "h6"
+        },
+        {
+          "component": "richtext",
+          "name": "titleSubtitle",
+          "label": "Title subtitle",
+          "valueType": "string"
+        },
+        {
+          "component": "richtext",
+          "name": "titleStandfirst",
+          "label": "Title standfirst",
+          "valueType": "string"
+        },
+        {
+          "component": "boolean",
+          "name": "titleShowLine",
+          "label": "Show accent line",
+          "valueType": "boolean"
+        },
+        {
+          "component": "text",
+          "name": "titleId",
+          "label": "Title ID",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "titleVariant",
+          "label": "Title style: variant",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "Secondary",
+              "value": "title--secondary"
+            }
+          ]
+        },
+        {
+          "component": "select",
+          "name": "titleLineColor",
+          "label": "Title style: line color",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (orange)",
+              "value": ""
+            },
+            {
+              "name": "cyan",
+              "value": "title--cyan"
+            },
+            {
+              "name": "yellow",
+              "value": "title--yellow"
+            },
+            {
+              "name": "gray-business",
+              "value": "title--gray-business"
+            },
+            {
+              "name": "gray-dark",
+              "value": "title--gray-dark"
+            },
+            {
+              "name": "bkj-yellow",
+              "value": "title--bkj-yellow"
+            },
+            {
+              "name": "bkj-turquoise",
+              "value": "title--bkj-turquoise"
+            },
+            {
+              "name": "bkj-blue",
+              "value": "title--bkj-blue"
+            },
+            {
+              "name": "ca-grey-input",
+              "value": "title--ca-grey-input"
+            },
+            {
+              "name": "bki-green",
+              "value": "title--bki-green"
+            },
+            {
+              "name": "bki-orange",
+              "value": "title--bki-orange"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "filters": []
+}

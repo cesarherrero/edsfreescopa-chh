@@ -1,0 +1,146 @@
+{
+  "definitions": [
+    {
+      "title": "Header Tools",
+      "id": "header-tools",
+      "model": "header-tools",
+      "filter": "header-tools",
+      "plugins": {
+        "da": {
+          "name": "header-tools",
+          "type": "key-value-block"
+        }
+      }
+    },
+    {
+      "title": "Header Tools Site",
+      "id": "header-tools-site",
+      "model": "header-tools-site",
+      "plugins": {
+        "da": {
+          "unsafeHTML": "<div><div>site</div><div></div><div></div><div></div></div>",
+          "fields": [
+            { "name": "link", "selector": "div:nth-child(2)" },
+            { "name": "text", "selector": "div:nth-child(3)" },
+            { "name": "current", "selector": "div:nth-child(4)" }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Header Tools Section",
+      "id": "header-tools-section",
+      "model": "header-tools-section",
+      "plugins": {
+        "da": {
+          "unsafeHTML": "<div><div>section</div><div></div><div></div><div></div></div>",
+          "fields": [
+            { "name": "link", "selector": "div:nth-child(2)" },
+            { "name": "text", "selector": "div:nth-child(3)" }
+          ]
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "header-tools",
+      "fields": [
+        {
+          "component": "select",
+          "name": "mode",
+          "label": "Mode",
+          "description": "Simple (bankinter.lu): grey band with the main button. Advanced (bankinter.com): sites bar, search box, icon, secondary and main buttons and sections bar.",
+          "valueType": "string",
+          "value": "simple",
+          "options": [
+            { "name": "Simple", "value": "simple" },
+            { "name": "Advanced", "value": "advanced" }
+          ]
+        },
+        { "component": "text", "name": "mainText", "label": "Main button: text", "description": "Shown only with text and link (e.g. Acceso clientes).", "valueType": "string" },
+        { "component": "text", "name": "mainLink", "label": "Main button: link", "description": "A page of the site or an external URL.", "valueType": "string" },
+        {
+          "component": "select",
+          "name": "mainColor",
+          "label": "Main button: background color",
+          "valueType": "string",
+          "value": "orange",
+          "options": [
+            { "name": "Orange", "value": "orange" },
+            { "name": "Cyan", "value": "cyan" },
+            { "name": "Yellow", "value": "yellow" },
+            { "name": "Blue", "value": "blue" },
+            { "name": "Grey", "value": "grey" }
+          ]
+        },
+        { "component": "text", "name": "mainIcon", "label": "Main button: icon", "description": "Name of the BK icon font (e.g. user-16); none for no icon. Empty: user-16.", "valueType": "string" },
+        {
+          "component": "boolean",
+          "name": "showSearch",
+          "label": "Show search box",
+          "description": "Search box before the buttons (results page /banca/buscador).",
+          "valueType": "boolean",
+          "condition": { "===": [{ "var": "mode" }, "advanced"] }
+        },
+        { "component": "text", "name": "secondaryText", "label": "Secondary button: text", "description": "E.g. Abre tu cuenta.", "valueType": "string", "condition": { "===": [{ "var": "mode" }, "advanced"] } },
+        { "component": "text", "name": "secondaryLink", "label": "Secondary button: link", "valueType": "string", "condition": { "===": [{ "var": "mode" }, "advanced"] } },
+        {
+          "component": "select",
+          "name": "secondaryColor",
+          "label": "Secondary button: background color",
+          "valueType": "string",
+          "value": "cyan",
+          "condition": { "===": [{ "var": "mode" }, "advanced"] },
+          "options": [
+            { "name": "Orange", "value": "orange" },
+            { "name": "Cyan", "value": "cyan" },
+            { "name": "Yellow", "value": "yellow" },
+            { "name": "Blue", "value": "blue" },
+            { "name": "Grey", "value": "grey" }
+          ]
+        },
+        { "component": "text", "name": "secondaryIcon", "label": "Secondary button: icon", "description": "Empty: check-circle-16.", "valueType": "string", "condition": { "===": [{ "var": "mode" }, "advanced"] } },
+        { "component": "text", "name": "iconButtonText", "label": "Icon button: text", "description": "Only the icon is shown; the text appears on hover and is read by screen readers (e.g. Oficinas y cajeros).", "valueType": "string", "condition": { "===": [{ "var": "mode" }, "advanced"] } },
+        { "component": "text", "name": "iconButtonLink", "label": "Icon button: link", "valueType": "string", "condition": { "===": [{ "var": "mode" }, "advanced"] } },
+        {
+          "component": "select",
+          "name": "iconButtonColor",
+          "label": "Icon button: background color",
+          "valueType": "string",
+          "value": "yellow",
+          "condition": { "===": [{ "var": "mode" }, "advanced"] },
+          "options": [
+            { "name": "Orange", "value": "orange" },
+            { "name": "Cyan", "value": "cyan" },
+            { "name": "Yellow", "value": "yellow" },
+            { "name": "Blue", "value": "blue" },
+            { "name": "Grey", "value": "grey" }
+          ]
+        },
+        { "component": "text", "name": "iconButtonIcon", "label": "Icon button: icon", "description": "Empty: location-16.", "valueType": "string", "condition": { "===": [{ "var": "mode" }, "advanced"] } }
+      ]
+    },
+    {
+      "id": "header-tools-site",
+      "fields": [
+        { "component": "text", "name": "link", "label": "Link", "description": "Top left links (Particulares, Empresas, Bróker...).", "valueType": "string", "required": true },
+        { "component": "text", "name": "text", "label": "Text (optional)", "description": "Leave empty to use the text of the link.", "valueType": "string" },
+        { "component": "boolean", "name": "current", "label": "Current site", "description": "Highlighted as the site the visitor is in.", "valueType": "boolean" }
+      ]
+    },
+    {
+      "id": "header-tools-section",
+      "fields": [
+        { "component": "text", "name": "link", "label": "Link", "description": "Second row (Banca particulares, Bankinter en familia...). The first one is the home of the section; the others are highlighted when the visited page is below them.", "valueType": "string", "required": true },
+        { "component": "text", "name": "text", "label": "Text (optional)", "description": "Leave empty to use the text of the link.", "valueType": "string" }
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "id": "header-tools",
+      "components": ["header-tools-site", "header-tools-section"]
+    }
+  ]
+}

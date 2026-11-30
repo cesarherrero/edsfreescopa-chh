@@ -1,0 +1,100 @@
+{
+  "definitions": [
+    {
+      "title": "Footer Simple",
+      "id": "footer-simple",
+      "model": "footer-simple",
+      "filter": "footer-simple",
+      "plugins": {
+        "da": {
+          "name": "footer-simple",
+          "type": "key-value-block"
+        }
+      }
+    },
+    {
+      "title": "Footer Simple Legal Link",
+      "id": "footer-simple-legal",
+      "model": "footer-simple-legal",
+      "plugins": {
+        "da": {
+          "unsafeHTML": "<div><div>legal</div><div>link</div><div></div><div></div></div>",
+          "fields": [
+            { "name": "type", "selector": "div:nth-child(2)" },
+            { "name": "link", "selector": "div:nth-child(3)" },
+            { "name": "text", "selector": "div:nth-child(4)" }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Footer Simple Column",
+      "id": "footer-simple-column",
+      "model": "footer-simple-column",
+      "plugins": {
+        "da": {
+          "unsafeHTML": "<div><div>column</div><div></div><div></div></div>",
+          "fields": [
+            { "name": "title", "selector": "div:nth-child(2)" },
+            { "name": "links", "selector": "div:nth-child(3)" }
+          ]
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "footer-simple",
+      "fields": [
+        {
+          "component": "select",
+          "name": "mode",
+          "label": "Mode",
+          "description": "Simple: white footer of bankinter.lu. Advanced: grey footer of bankinter.com, with up to four columns of links.",
+          "valueType": "string",
+          "value": "simple",
+          "options": [
+            { "name": "Simple", "value": "simple" },
+            { "name": "Advanced", "value": "advanced" }
+          ]
+        },
+        { "component": "reference", "name": "logo", "label": "Logo", "description": "Shown in a 173 x 52 box in Simple mode, 162 x 24 in Advanced mode.", "valueType": "string" },
+        { "component": "text", "name": "logoLink", "label": "Logo link (optional)", "description": "Usually the home page of the site.", "valueType": "string" },
+        { "component": "text", "name": "logoText", "label": "Logo accessible text", "description": "Read by screen readers instead of the image, e.g. Inicio - web luxemburgo.", "valueType": "string" },
+        { "component": "boolean", "name": "hideLanguages", "label": "Hide language links", "description": "The language links are automatic: the visited page in each language of the site (query index), or the home of the language.", "valueType": "boolean" }
+      ]
+    },
+    {
+      "id": "footer-simple-legal",
+      "fields": [
+        {
+          "component": "select",
+          "name": "type",
+          "label": "Type",
+          "description": "Cookie settings opens the cookie preferences panel (OneTrust): it needs a text, not a link.",
+          "valueType": "string",
+          "value": "link",
+          "options": [
+            { "name": "Link", "value": "link" },
+            { "name": "Cookie settings", "value": "cookies" }
+          ]
+        },
+        { "component": "text", "name": "link", "label": "Link", "description": "A page of the site or an external URL. Not used by Cookie settings.", "valueType": "string", "condition": { "===": [{ "var": "type" }, "link"] } },
+        { "component": "text", "name": "text", "label": "Text", "description": "Leave empty to use the text of the link (required for Cookie settings).", "valueType": "string" }
+      ]
+    },
+    {
+      "id": "footer-simple-column",
+      "fields": [
+        { "component": "text", "name": "title", "label": "Title", "valueType": "string" },
+        { "component": "richtext", "name": "links", "label": "Links", "description": "Bulleted list with one link per item (Advanced mode only). A column without title and links is not shown.", "valueType": "string" }
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "id": "footer-simple",
+      "components": ["footer-simple-legal", "footer-simple-column"]
+    }
+  ]
+}

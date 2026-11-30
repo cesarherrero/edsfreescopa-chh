@@ -1,0 +1,493 @@
+{
+  "definitions": [
+    {
+      "title": "Lista Colores Numerada",
+      "id": "lista-colores-numerada",
+      "model": "lista-colores-numerada",
+      "plugins": {
+        "da": {
+          "name": "lista-colores-numerada",
+          "type": "key-value-block"
+        }
+      },
+      "filter": "lista-colores-numerada"
+    },
+    {
+      "title": "Numbered Item (first list)",
+      "id": "lista-colores-numerada-item",
+      "model": "lista-colores-numerada-item",
+      "plugins": {
+        "da": {
+          "unsafeHTML": "<div><div>list1</div><div></div><div></div></div>",
+          "fields": [
+            {
+              "name": "title",
+              "selector": "div:nth-child(2)"
+            },
+            {
+              "name": "text",
+              "selector": "div:nth-child(3)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Numbered Item (second list)",
+      "id": "lista-colores-numerada-item-2",
+      "model": "lista-colores-numerada-item-2",
+      "plugins": {
+        "da": {
+          "unsafeHTML": "<div><div>list2</div><div></div><div></div></div>",
+          "fields": [
+            {
+              "name": "title",
+              "selector": "div:nth-child(2)"
+            },
+            {
+              "name": "text",
+              "selector": "div:nth-child(3)"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "lista-colores-numerada",
+      "fields": [
+        {
+          "component": "select",
+          "name": "layout",
+          "label": "Layout",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "One list with a general title (List Color)",
+              "value": "single"
+            },
+            {
+              "name": "One or two lists in columns, each with its own title",
+              "value": "columns"
+            }
+          ],
+          "value": "single"
+        },
+        {
+          "component": "text",
+          "name": "title",
+          "label": "Title",
+          "valueType": "string",
+          "condition": {
+            "!==": [
+              {
+                "var": "layout"
+              },
+              "columns"
+            ]
+          }
+        },
+        {
+          "component": "select",
+          "name": "titleColor",
+          "label": "Title line color",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Orange (default)",
+              "value": ""
+            },
+            {
+              "name": "Cyan",
+              "value": "cyan"
+            },
+            {
+              "name": "Yellow",
+              "value": "yellow"
+            },
+            {
+              "name": "Grey business",
+              "value": "gray-business"
+            }
+          ],
+          "value": ""
+        },
+        {
+          "component": "select",
+          "name": "titleSpacing",
+          "label": "Title spacing",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "40px (24px on mobile)",
+              "value": "mb-24 mb-sm-40"
+            },
+            {
+              "name": "32px",
+              "value": "margin-bottom_32 margin-bottom_32-xs"
+            },
+            {
+              "name": "40px",
+              "value": "margin-bottom_40"
+            },
+            {
+              "name": "64px (32px on mobile)",
+              "value": "margin-bottom_64 margin-bottom_32-xs"
+            }
+          ],
+          "value": "mb-24 mb-sm-40"
+        },
+        {
+          "component": "select",
+          "name": "titleLevel",
+          "label": "Title level",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "1"
+            },
+            {
+              "name": "H2",
+              "value": "2"
+            },
+            {
+              "name": "H3",
+              "value": "3"
+            },
+            {
+              "name": "H4",
+              "value": "4"
+            },
+            {
+              "name": "H5",
+              "value": "5"
+            },
+            {
+              "name": "H6",
+              "value": "6"
+            }
+          ],
+          "value": "2"
+        },
+        {
+          "component": "select",
+          "name": "titleSize",
+          "label": "Title size",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ]
+        },
+        {
+          "component": "text",
+          "name": "list1Title",
+          "label": "First list title",
+          "valueType": "string",
+          "condition": {
+            "===": [
+              {
+                "var": "layout"
+              },
+              "columns"
+            ]
+          }
+        },
+        {
+          "component": "select",
+          "name": "list1Color",
+          "label": "First list color",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Cyan",
+              "value": "cyan"
+            },
+            {
+              "name": "Yellow",
+              "value": "yellow"
+            },
+            {
+              "name": "Dark grey",
+              "value": "ca-grey-dark"
+            },
+            {
+              "name": "Light grey",
+              "value": "ca-grey-input"
+            },
+            {
+              "name": "Turquoise",
+              "value": "bkj-turquoise"
+            },
+            {
+              "name": "Green",
+              "value": "bki-green"
+            },
+            {
+              "name": "Orange",
+              "value": "bki-orange"
+            }
+          ],
+          "value": "cyan"
+        },
+        {
+          "component": "text",
+          "name": "list2Title",
+          "label": "Second list title",
+          "valueType": "string",
+          "condition": {
+            "===": [
+              {
+                "var": "layout"
+              },
+              "columns"
+            ]
+          }
+        },
+        {
+          "component": "select",
+          "name": "list2Color",
+          "label": "Second list color",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Cyan",
+              "value": "cyan"
+            },
+            {
+              "name": "Yellow",
+              "value": "yellow"
+            },
+            {
+              "name": "Dark grey",
+              "value": "ca-grey-dark"
+            },
+            {
+              "name": "Light grey",
+              "value": "ca-grey-input"
+            },
+            {
+              "name": "Turquoise",
+              "value": "bkj-turquoise"
+            },
+            {
+              "name": "Green",
+              "value": "bki-green"
+            },
+            {
+              "name": "Orange",
+              "value": "bki-orange"
+            }
+          ],
+          "value": "cyan",
+          "condition": {
+            "===": [
+              {
+                "var": "layout"
+              },
+              "columns"
+            ]
+          }
+        },
+        {
+          "component": "select",
+          "name": "width",
+          "label": "Width",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default (whole row with one list, half with columns)",
+              "value": ""
+            },
+            {
+              "name": "Half (6 of 12)",
+              "value": "6"
+            },
+            {
+              "name": "8 of 12",
+              "value": "8"
+            },
+            {
+              "name": "10 of 12",
+              "value": "10"
+            },
+            {
+              "name": "Whole row",
+              "value": "12"
+            }
+          ],
+          "value": ""
+        },
+        {
+          "component": "select",
+          "name": "spacing",
+          "label": "Bottom spacing",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "64px (40px on mobile)",
+              "value": "margin-bottom_64 margin-bottom_40-xs"
+            },
+            {
+              "name": "40px",
+              "value": "margin-bottom_40"
+            },
+            {
+              "name": "40px (24px on mobile)",
+              "value": "mb-24 mb-sm-40"
+            },
+            {
+              "name": "None",
+              "value": "mb-0"
+            }
+          ],
+          "value": "margin-bottom_64 margin-bottom_40-xs"
+        },
+        {
+          "component": "select",
+          "name": "itemTitleLevel",
+          "label": "Item title level",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "1"
+            },
+            {
+              "name": "H2",
+              "value": "2"
+            },
+            {
+              "name": "H3",
+              "value": "3"
+            },
+            {
+              "name": "H4",
+              "value": "4"
+            },
+            {
+              "name": "H5",
+              "value": "5"
+            },
+            {
+              "name": "H6",
+              "value": "6"
+            }
+          ],
+          "value": "3"
+        },
+        {
+          "component": "select",
+          "name": "itemTitleSize",
+          "label": "Item title size",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ],
+          "value": "h4"
+        },
+        {
+          "component": "text",
+          "name": "id",
+          "label": "ID",
+          "valueType": "string",
+          "description": "Optional. Anchor id of the block."
+        }
+      ]
+    },
+    {
+      "id": "lista-colores-numerada-item",
+      "fields": [
+        {
+          "component": "text",
+          "name": "title",
+          "label": "Title",
+          "valueType": "string"
+        },
+        {
+          "component": "richtext",
+          "name": "text",
+          "label": "Text",
+          "valueType": "string"
+        }
+      ]
+    },
+    {
+      "id": "lista-colores-numerada-item-2",
+      "fields": [
+        {
+          "component": "text",
+          "name": "title",
+          "label": "Title",
+          "valueType": "string"
+        },
+        {
+          "component": "richtext",
+          "name": "text",
+          "label": "Text",
+          "valueType": "string"
+        }
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "id": "lista-colores-numerada",
+      "components": [
+        "lista-colores-numerada-item",
+        "lista-colores-numerada-item-2"
+      ]
+    }
+  ]
+}

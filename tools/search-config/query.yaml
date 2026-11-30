@@ -16,6 +16,7 @@ indices:
       - '/fr/**'
       - '/jp'
       - '/jp/**'
+      - '/lu/**'
       - '/**/nav'
       - '/**/footer'
       - '/**/search'
@@ -136,6 +137,35 @@ indices:
         value: match(attribute(el, "content"), "https:\\/\\/[^/]+(\\/.*)")
       template:
         select: head > meta[name="template"]
+        value: attribute(el, "content")
+      robots:
+        select: head > meta[name="robots"]
+        value: attribute(el, "content")
+      lastModified:
+        select: none
+        value: parseTimestamp(headers["last-modified"], "ddd, DD MMM YYYY hh:mm:ss GMT")
+  # bankinter.lu: site tree of the cti-commons blocks (Header Navigation simple menu, Breadcrumb,
+  # language links of Footer Simple), see scripts/cti-commons.js
+  lu:
+    include:
+      - '/lu/**'
+    exclude:
+      - '/lu/*/nav'
+      - '/lu/*/footer'
+      - '/lu/**/drafts/**'
+    target: /lu/query-index.json
+    properties:
+      title:
+        select: head > meta[property="og:title"]
+        value: attribute(el, "content")
+      nav-title:
+        select: head > meta[name="nav-title"]
+        value: attribute(el, "content")
+      hide-in-nav:
+        select: head > meta[name="hide-in-nav"]
+        value: attribute(el, "content")
+      nav-order:
+        select: head > meta[name="nav-order"]
         value: attribute(el, "content")
       robots:
         select: head > meta[name="robots"]

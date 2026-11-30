@@ -9,13 +9,32 @@
     "id": "section",
     "components": [
       "accordion",
+      "agrupacion-de-enlaces",
+      "agrupacion-destacados",
+      "agrupacion-destacados-imagen-animada",
+      "banner-carousel-corporatif",
+      "banner-imagen-de-fondo",
+      "destacado-principal",
+      "destacado-simple",
+      "destacados-card",
+      "destacados-imagen-animada-card",
+      "enlace-card",
+      "lista-colores-numerada",
+      "mapa-web",
+      "simple-info",
+      "simple-info-card",
+      "title",
       "cards",
       "carousel",
       "columns",
       "content-block",
       "embed",
+      "footer-footer",
+      "footer-simple",
       "fragment",
       "form",
+      "header-navigation",
+      "header-tools",
       "hero",
       "image",
       "quote",
@@ -31,6 +50,12 @@
     "id": "accordion",
     "components": [
       "accordion-item"
+    ]
+  },
+  {
+    "id": "banner-carousel-corporatif",
+    "components": [
+      "banner-carousel-corporatif-slide"
     ]
   },
   {
@@ -66,6 +91,46 @@
     "id": "content-block",
     "components": [
       "content-block-video"
+    ]
+  },
+  {
+    "id": "footer-footer",
+    "components": [
+      "footer-footer-social"
+    ]
+  },
+  {
+    "id": "footer-simple",
+    "components": [
+      "footer-simple-legal",
+      "footer-simple-column"
+    ]
+  },
+  {
+    "id": "header-navigation",
+    "components": [
+      "header-navigation-item"
+    ]
+  },
+  {
+    "id": "header-tools",
+    "components": [
+      "header-tools-site",
+      "header-tools-section"
+    ]
+  },
+  {
+    "id": "lista-colores-numerada",
+    "components": [
+      "lista-colores-numerada-item",
+      "lista-colores-numerada-item-2"
+    ]
+  },
+  {
+    "id": "mapa-web",
+    "components": [
+      "mapa-web-section",
+      "mapa-web-pages"
     ]
   },
   {

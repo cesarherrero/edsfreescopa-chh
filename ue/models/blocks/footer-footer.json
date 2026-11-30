@@ -1,0 +1,93 @@
+{
+  "definitions": [
+    {
+      "title": "Footer Footer",
+      "id": "footer-footer",
+      "model": "footer-footer",
+      "filter": "footer-footer",
+      "plugins": {
+        "da": {
+          "name": "footer-footer",
+          "type": "key-value-block"
+        }
+      }
+    },
+    {
+      "title": "Footer Footer Social Network",
+      "id": "footer-footer-social",
+      "model": "footer-footer-social",
+      "plugins": {
+        "da": {
+          "unsafeHTML": "<div><div>social</div><div></div><div></div><div></div><div></div></div>",
+          "fields": [
+            { "name": "network", "selector": "div:nth-child(2)" },
+            { "name": "link", "selector": "div:nth-child(3)" },
+            { "name": "text", "selector": "div:nth-child(4)" },
+            { "name": "target", "selector": "div:nth-child(5)" }
+          ]
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "footer-footer",
+      "fields": [
+        {
+          "component": "select",
+          "name": "color",
+          "label": "Color",
+          "description": "Background of the band. Grey: bankinter.lu, roboadvisor. Light grey: blog.",
+          "valueType": "string",
+          "value": "grey",
+          "options": [
+            { "name": "Grey", "value": "grey" },
+            { "name": "Light grey", "value": "light-grey" }
+          ]
+        },
+        { "component": "text", "name": "copyright", "label": "Copyright (optional)", "description": "E.g. © Copyright Bankinter Luxembourg (shown in capital letters).", "valueType": "string" }
+      ]
+    },
+    {
+      "id": "footer-footer-social",
+      "fields": [
+        {
+          "component": "select",
+          "name": "network",
+          "label": "Network",
+          "valueType": "string",
+          "options": [
+            { "name": "Facebook", "value": "facebook_32" },
+            { "name": "LinkedIn", "value": "linkedin_32" },
+            { "name": "YouTube", "value": "youtube_32" },
+            { "name": "X", "value": "twitter_32" },
+            { "name": "Telegram", "value": "telegram-16" },
+            { "name": "Instagram", "value": "instagram-16" },
+            { "name": "TikTok", "value": "tiktok-16" },
+            { "name": "Blog", "value": "blog_32" },
+            { "name": "WhatsApp", "value": "whatsapp-16" }
+          ]
+        },
+        { "component": "text", "name": "link", "label": "Link", "valueType": "string", "required": true },
+        { "component": "text", "name": "text", "label": "Accessible text (optional)", "description": "Read by screen readers, e.g. Ir a Bankinter en Facebook. Empty: the name of the network.", "valueType": "string" },
+        {
+          "component": "select",
+          "name": "target",
+          "label": "Open in",
+          "valueType": "string",
+          "value": "_blank",
+          "options": [
+            { "name": "New window", "value": "_blank" },
+            { "name": "Same window", "value": "_self" }
+          ]
+        }
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "id": "footer-footer",
+      "components": ["footer-footer-social"]
+    }
+  ]
+}

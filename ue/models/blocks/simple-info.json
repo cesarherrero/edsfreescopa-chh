@@ -1,0 +1,321 @@
+{
+  "definitions": [
+    {
+      "title": "Simple Info",
+      "id": "simple-info",
+      "model": "simple-info",
+      "plugins": {
+        "da": {
+          "name": "simple-info",
+          "type": "key-value-block"
+        }
+      }
+    },
+    {
+      "title": "Simple Info Card",
+      "id": "simple-info-card",
+      "model": "simple-info-card",
+      "plugins": {
+        "da": {
+          "name": "simple-info-card",
+          "type": "key-value-block"
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "simple-info",
+      "fields": [
+        {
+          "component": "select",
+          "name": "columns",
+          "label": "Columns",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "1 column",
+              "value": "1"
+            },
+            {
+              "name": "2 columns (default)",
+              "value": "2"
+            },
+            {
+              "name": "3 columns",
+              "value": "3"
+            }
+          ],
+          "value": "2",
+          "description": "Place the cards right after the group block, in the same section."
+        },
+        {
+          "component": "select",
+          "name": "titleLevel",
+          "label": "Title level of the cards",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "1"
+            },
+            {
+              "name": "H2",
+              "value": "2"
+            },
+            {
+              "name": "H3",
+              "value": "3"
+            },
+            {
+              "name": "H4",
+              "value": "4"
+            },
+            {
+              "name": "H5",
+              "value": "5"
+            },
+            {
+              "name": "H6",
+              "value": "6"
+            }
+          ],
+          "value": "3"
+        },
+        {
+          "component": "select",
+          "name": "titleSize",
+          "label": "Title size of the cards",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "H1",
+              "value": "h1"
+            },
+            {
+              "name": "H2",
+              "value": "h2"
+            },
+            {
+              "name": "H3",
+              "value": "h3"
+            },
+            {
+              "name": "H4",
+              "value": "h4"
+            },
+            {
+              "name": "H5",
+              "value": "h5"
+            },
+            {
+              "name": "H6",
+              "value": "h6"
+            }
+          ],
+          "value": "h4"
+        },
+        {
+          "component": "select",
+          "name": "margin",
+          "label": "Bottom margin",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "64 / 104 px (default)",
+              "value": ""
+            },
+            {
+              "name": "40 / 64 px",
+              "value": "64"
+            },
+            {
+              "name": "40 px",
+              "value": "40"
+            },
+            {
+              "name": "32 px",
+              "value": "32"
+            },
+            {
+              "name": "None",
+              "value": "0"
+            }
+          ],
+          "value": ""
+        },
+        {
+          "component": "boolean",
+          "name": "greyBand",
+          "label": "Grey band",
+          "valueType": "boolean",
+          "description": "Grey background across the whole width."
+        },
+        {
+          "component": "boolean",
+          "name": "alignWithIcon",
+          "label": "Align texts with the icon",
+          "valueType": "boolean"
+        },
+        {
+          "component": "boolean",
+          "name": "equalSize",
+          "label": "Equal height of titles and first paragraphs",
+          "valueType": "boolean"
+        },
+        {
+          "component": "text",
+          "name": "id",
+          "label": "ID",
+          "valueType": "string",
+          "description": "Optional. Anchor id of the block."
+        }
+      ]
+    },
+    {
+      "id": "simple-info-card",
+      "fields": [
+        {
+          "component": "text",
+          "name": "title",
+          "label": "Title",
+          "valueType": "string"
+        },
+        {
+          "component": "richtext",
+          "name": "text",
+          "label": "Text",
+          "valueType": "string"
+        },
+        {
+          "component": "reference",
+          "name": "image",
+          "label": "Image",
+          "valueType": "string",
+          "description": "Optional. With an image the square and the line are not shown."
+        },
+        {
+          "component": "text",
+          "name": "alt",
+          "label": "Alternative text",
+          "valueType": "string"
+        },
+        {
+          "component": "select",
+          "name": "view",
+          "label": "View",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "None",
+              "value": ""
+            },
+            {
+              "name": "Square",
+              "value": "square"
+            },
+            {
+              "name": "Line",
+              "value": "line"
+            }
+          ],
+          "value": ""
+        },
+        {
+          "component": "text",
+          "name": "itemIcon",
+          "label": "Square icon",
+          "valueType": "string",
+          "description": "Icon name of the design system. Required by the Square view."
+        },
+        {
+          "component": "select",
+          "name": "color",
+          "label": "Color",
+          "valueType": "string",
+          "options": [
+            {
+              "name": "Default",
+              "value": ""
+            },
+            {
+              "name": "orange",
+              "value": "orange"
+            },
+            {
+              "name": "yellow",
+              "value": "yellow"
+            },
+            {
+              "name": "cyan",
+              "value": "cyan"
+            },
+            {
+              "name": "gray-dark",
+              "value": "gray-dark"
+            },
+            {
+              "name": "gray-business",
+              "value": "gray-business"
+            },
+            {
+              "name": "bkj-yellow",
+              "value": "bkj-yellow"
+            },
+            {
+              "name": "bkj-red",
+              "value": "bkj-red"
+            },
+            {
+              "name": "bkj-blue",
+              "value": "bkj-blue"
+            },
+            {
+              "name": "bkj-turquoise",
+              "value": "bkj-turquoise"
+            },
+            {
+              "name": "bki-orange",
+              "value": "bki-orange"
+            },
+            {
+              "name": "bki-green",
+              "value": "bki-green"
+            },
+            {
+              "name": "ca-grey-input",
+              "value": "ca-grey-input"
+            }
+          ],
+          "value": ""
+        },
+        {
+          "component": "text",
+          "name": "linkText",
+          "label": "Link text",
+          "valueType": "string"
+        },
+        {
+          "component": "aem-content",
+          "name": "link",
+          "label": "Link",
+          "valueType": "string",
+          "description": "Use #cookie-settings to open the cookie preferences panel."
+        },
+        {
+          "component": "boolean",
+          "name": "linkTarget",
+          "label": "Open link in new tab",
+          "valueType": "boolean"
+        },
+        {
+          "component": "text",
+          "name": "icon",
+          "label": "Link icon",
+          "valueType": "string"
+        }
+      ]
+    }
+  ],
+  "filters": []
+}
